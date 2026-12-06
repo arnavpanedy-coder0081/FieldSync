@@ -1,1 +1,423 @@
-YªçŠx-®éÜj×¢ëiºÚ+Š§j[h‘éÜ¢éíçÝ4N‹Z–‹­¦ëeŠw¬ÕÁ…­…”½´¹•á…µÁ±”¹™¥•±‘Íå¹Œ¹‘…Ñ„¹±½…°4(4)¥µÁ½ÉÐ…¹‘É½¥¹½¹Ñ•¹Ð¹½¹Ñ•áÐ4)¥µÁ½ÉÐ…¹‘É½¥¹½¹Ñ•¹Ð¹M¡…É•‘AÉ•™•É•¹•Ì4)¥µÁ½ÉÐ…¹‘É½¥¹ÕÑ¥°¹Ñ½µ¥¥±”4)¥µÁ½ÉÐ½´¹•á…µÁ±”¹™¥•±‘Íå¹Œ¹‘…Ñ„¹µ½‘•±Ì¹Õ‘¥ÑÙ•¹Ð4)¥µÁ½ÉÐ½´¹•á…µÁ±”¹™¥•±‘Íå¹Œ¹‘…Ñ„¹µ½‘•±Ì¹Må¹=Á•É…Ñ¥½¸4)¥µÁ½ÉÐ½´¹•á…µÁ±”¹™¥•±‘Íå¹Œ¹‘…Ñ„¹µ½‘•±Ì¹Må¹MÑ…ÑÕÌ4)¥µÁ½ÉÐ½´¹•á…µÁ±”¹™¥•±‘Íå¹Œ¹‘…Ñ„¹µ½‘•±Ì¹MÕÉÙ•åI•ÍÁ½¹Í”4)¥µÁ½ÉÐ½´¹•á…µÁ±”¹™¥•±‘Íå¹Œ¹‘…Ñ„¹µ½‘•±Ì¹UÍ•ÉI½±”4)¥µÁ½ÉÐ½Éœ¹©Í½¸¹)M=9ÉÉ…ä4)¥µÁ½ÉÐ½Éœ¹©Í½¸¹)M=9=‰©•Ð4)¥µÁ½ÉÐ©…Ù„¹¥¼¹¥±”4)¥µÁ½ÉÐ©…Ù„¹ÕÑ¥°¹UU%4(4(¼¨¨MÑ½É•ÌÍÕÉÙ•äÉ•ÍÁ½¹Í•Ì…¹Ñ¡”Íå¹ŒÅÕ•Õ”¥¸Ñ¡”…ÁÀÌÁÉ¥Ù…Ñ”™¥±•Ì¸€¨¼4)±…ÍÌ1½…±…Ñ…‰…Í•5…¹…•È¡ÁÉ¥Ù…Ñ”Ù…°½¹Ñ•áÐè½¹Ñ•áÐ¤ì4(4(€€€ÁÉ¥Ù…Ñ”Ù…°ÁÉ•™ÌèM¡…É•‘AÉ•™•É•¹•Ì€ô½¹Ñ•áÐ¹•ÑM¡…É•‘AÉ•™•É•¹•Ì ‰™¥•±‘Íå¹}‘‰}ÁÉ•™Ìˆ°½¹Ñ•áÐ¹5=}AI%YQ¤4(€€€ÁÉ¥Ù…Ñ”Ù…°ÍÑ½É…•¥Èè¥±”€ô¥±”¡½¹Ñ•áÐ¹™¥±•Í¥È°€‰™¥•±‘Íå¹}‘…Ñ„ˆ¤¹…ÁÁ±äì4(€€€€€€€¥˜€ …•á¥ÍÑÌ ¤€˜˜€…µ­‘¥ÉÌ ¤¤•ÉÉ½È ‰U¹…‰±”Ñ¼É•…Ñ”¥•±‘Må¹ŒÍÑ½É…”ˆ¤4(€€€ô4(€€€ÁÉ¥Ù…Ñ”Ù…°…ÑÑ…¡µ•¹ÑÍ¥Èè¥±”€ô¥±”¡½¹Ñ•áÐ¹™¥±•Í¥È°€‰…ÑÑ…¡µ•¹ÑÌˆ¤¹…ÁÁ±äì4(€€€€€€€¥˜€ …•á¥ÍÑÌ ¤€˜˜€…µ­‘¥ÉÌ ¤¤•ÉÉ½È ‰U¹…‰±”Ñ¼É•…Ñ”¥•±‘Må¹Œ…ÑÑ…¡µ•¹ÑÌÍÑ½É…”ˆ¤4(€€€ô4(4(€€€ÁÉ¥Ù…Ñ”Ù…°É•ÍÁ½¹Í•Í¥±”€ô¥±”¡ÍÑ½É…•¥È°€‰É•ÍÁ½¹Í•Ì¹©Í½¸ˆ¤4(€€€ÁÉ¥Ù…Ñ”Ù…°½Á•É…Ñ¥½¹Í¥±”€ô¥±”¡ÍÑ½É…•¥È°€‰Íå¹}ÅÕ•Õ”¹©Í½¸ˆ¤4(€€€ÁÉ¥Ù…Ñ”Ù…°…Õ‘¥Ñ¥±”€ô¥±”¡ÍÑ½É…•¥È°€‰…Õ‘¥Ñ}±½œ¹©Í½¸ˆ¤4(€€€Ù…È¥¹¥Ñ¥…±¥é…Ñ¥½¹ÉÉ½ÈèMÑÉ¥¹œü€ô¹Õ±°4(€€€€€€€ÁÉ¥Ù…Ñ”Í•Ð4(4(€€€¥¹¥Ðì4(€€€€€€€ÑÉäì4(€€€€€€€€€€€¥˜€ …É•ÍÁ½¹Í•Í¥±”¹•á¥ÍÑÌ ¤¤Í…Ù•I•ÍÁ½¹Í•ÍQ½¥Í¬¡•µÁÑå1¥ÍÐ ¤¤4(€€€€€€€€€€€¥˜€ …½Á•É…Ñ¥½¹Í¥±”¹•á¥ÍÑÌ ¤¤Í…Ù•=Á•É…Ñ¥½¹ÍQ½¥Í¬¡•µÁÑå1¥ÍÐ ¤¤4(€€€€€€€€€€€¥˜€ ……Õ‘¥Ñ¥±”¹•á¥ÍÑÌ ¤¤Í…Ù•Õ‘¥ÑÙ•¹ÑÍQ½¥Í¬¡•µÁÑå1¥ÍÐ ¤¤4(€€€€€€€€€€€½ÉÉ•ÑAÉ•Ù¥½ÕÍM¥µÕ±…Ñ•‘Må¹I•ÍÕ±ÑÌ ¤4(€€€€€€€€€€€É•½¹¥±•A•¹‘¥¹MÕ‰µ¥ÍÍ¥½¹Ì ¤4(€€€€€€€ô…Ñ €¡•ÉÉ½Èèá•ÁÑ¥½¸¤ì4(€€€€€€€€€€€¥¹¥Ñ¥…±¥é…Ñ¥½¹ÉÉ½È€ô•ÉÉ½È¹µ•ÍÍ…”€üè€‰1½…°¥•±‘Må¹Œ‘…Ñ„½Õ±¹½Ð‰”¥¹¥Ñ¥…±¥é•¸ˆ4(€€€€€€€ô4(€€€ô4(4(€€€™Õ¸±•…É%¹¥Ñ¥…±¥é…Ñ¥½¹ÉÉ½È ¤ì4(€€€€€€€¥¹¥Ñ¥…±¥é…Ñ¥½¹ÉÉ½È€ô¹Õ±°4(€€€ô4(4(€€€Må¹¡É½¹¥é•4(€€€ÁÉ¥Ù…Ñ”™Õ¸½ÉÉ•ÑAÉ•Ù¥½ÕÍM¥µÕ±…Ñ•‘Må¹I•ÍÕ±ÑÌ ¤ì4(€€€€€€€Ù…°½±‘MÕ•ÍÍ•Ì€ô•Ñ±±I•ÍÁ½¹Í•Ì ¤¹™¥±Ñ•Èì¥Ð¹¥Í½µÁ±•Ñ•€˜˜¥Ð¹Íå¹MÑ…ÑÕÌ€ôôMå¹MÑ…ÑÕÌ¹Me9ô4(€€€€€€€¥˜€¡½±‘MÕ•ÍÍ•Ì¹¥ÍµÁÑä ¤¤É•ÑÕÉ¸4(4(€€€€€€€Ù…°…™™•Ñ•‘%‘Ì€ô½±‘MÕ•ÍÍ•Ì¹µ…ÁQ¼¡µÕÑ…‰±•M•Ñ=˜ ¤¤ì¥Ð¹É•½É‘%ô4(€€€€€€€Ù…°µ•ÍÍ…”€ô€‰¸•…É±¥•È…ÁÀÙ•ÉÍ¥½¸µ…É­•Ñ¡¥ÌÉ•½ÉÍå¹•Ý¥Ñ¡½ÕÐ„Í•ÉÙ•È¸%ÐÉ•µ…¥¹ÌÍ…Ù•½¸Ñ¡¥Ì‘•Ù¥”¸ˆ4(€€€€€€€Ù…°½Á•É…Ñ¥½¹Ì€ô•Ñ±±Må¹=Á•É…Ñ¥½¹Ì ¤¹Ñ½5ÕÑ…‰±•1¥ÍÐ ¤4(€€€€€€€½±‘MÕ•ÍÍ•Ì¹™½É… ìÉ•ÍÁ½¹Í”€´ø4(€€€€€€€€€€€Ù…°¥¹‘•à€ô½Á•É…Ñ¥½¹Ì¹¥¹‘•á=™¥ÉÍÐì¥Ð¹É•½É‘%€ôôÉ•ÍÁ½¹Í”¹É•½É‘%ô4(€€€€€€€€€€€¥˜€¡¥¹‘•à€øô€À¤ì4(€€€€€€€€€€€€€€€½Á•É…Ñ¥½¹Ím¥¹‘•át€ô½Á•É…Ñ¥½¹Ím¥¹‘•át¹½Áä 4(€€€€€€€€€€€€€€€€€€€ÍÑ…ÑÕÌ€ôMå¹MÑ…ÑÕÌ¹Me9}II=H°4(€€€€€€€€€€€€€€€€€€€•ÉÉ½É5•ÍÍ…”€ôµ•ÍÍ…”4(€€€€€€€€€€€€€€€€¤4(€€€€€€€€€€€ô•±Í”ì4(€€€€€€€€€€€€€€€½Á•É…Ñ¥½¹Ì€¬ôMå¹=Á•É…Ñ¥½¸ 4(€€€€€€€€€€€€€€€€€€€É•½É‘%€ôÉ•ÍÁ½¹Í”¹É•½É‘%°4(€€€€€€€€€€€€€€€€€€€™½ÉµQ¥Ñ±”€ôÉ•ÍÁ½¹Í”¹™½ÉµQ¥Ñ±”°4(€€€€€€€€€€€€€€€€€€€½Á•É…Ñ¥½¹QåÁ”€ô€‰IQˆ°4(€€€€€€€€€€€€€€€€€€€ÍÑ…ÑÕÌ€ôMå¹MÑ…ÑÕÌ¹Me9}II=H°4(€€€€€€€€€€€€€€€€€€€•ÉÉ½É5•ÍÍ…”€ôµ•ÍÍ…”4(€€€€€€€€€€€€€€€€¤4(€€€€€€€€€€€ô4(€€€€€€€ô4(€€€€€€€Í…Ù•=Á•É…Ñ¥½¹ÍQ½¥Í¬¡½Á•É…Ñ¥½¹Ì¤4(€€€€€€€Ù…°É•ÍÁ½¹Í•Ì€ô•Ñ±±I•ÍÁ½¹Í•Ì ¤¹µ…ÀìÉ•ÍÁ½¹Í”€´ø4(€€€€€€€€€€€¥˜€¡É•ÍÁ½¹Í”¹É•½É‘%¥¸…™™•Ñ•‘%‘Ì¤ì4(€€€€€€€€€€€€€€€É•ÍÁ½¹Í”¹½Áä¡Íå¹MÑ…ÑÕÌ€ôMå¹MÑ…ÑÕÌ¹Me9}II=H°Íå¹ÉÉ½ÉI•…Í½¸€ôµ•ÍÍ…”°Í•ÉÙ•ÉY•ÉÍ¥½¸€ô€À¤4(€€€€€€€€€€€ô•±Í”É•ÍÁ½¹Í”4(€€€€€€€ô4(€€€€€€€Í…Ù•I•ÍÁ½¹Í•ÍQ½¥Í¬¡É•ÍÁ½¹Í•Ì¤4(€€€€€€€…‘‘Õ‘¥ÑÙ•¹Ð ‰Må¹ŒMÑ…ÑÕÌ½ÉÉ•Ñ•ˆ°€‰1½…°I•½É‘Ìˆ°€‰I•½Á•¹•€‘í½±‘MÕ•ÍÍ•Ì¹Í¥é•ôÉ•½É¡Ì¤™É½´„ÁÉ•Ù¥½ÕÌÍ¥µÕ±…Ñ•Íå¹Œˆ¤4(€€€ô4(4(€€€Må¹¡É½¹¥é•4(€€€ÁÉ¥Ù…Ñ”™Õ¸É•½¹¥±•A•¹‘¥¹MÕ‰µ¥ÍÍ¥½¹Ì ¤ì4(€€€€€€€Ù…°ÅÕ•Õ•‘%‘Ì€ô•Ñ±±Må¹=Á•É…Ñ¥½¹Ì ¤¹µ…ÁQ¼¡µÕÑ…‰±•M•Ñ=˜ ¤¤ì¥Ð¹É•½É‘%ô4(€€€€€€€•Ñ±±I•ÍÁ½¹Í•Ì ¤4(€€€€€€€€€€€€¹™¥±Ñ•Èì¥Ð¹¥Í½µÁ±•Ñ•€˜˜¥Ð¹Íå¹MÑ…ÑÕÌ¥¸Í•Ñ=˜¡Må¹MÑ…ÑÕÌ¹A9%9}Me9°Må¹MÑ…ÑÕÌ¹Me9}II=H¤ô4(€€€€€€€€€€€€¹™¥±Ñ•É9½Ðì¥Ð¹É•½É‘%¥¸ÅÕ•Õ•‘%‘Ìô4(€€€€€€€€€€€€¹™½É… ìÉ•ÍÁ½¹Í”€´ø4(€€€€€€€€€€€€€€€ÅÕ•Õ•Må¹=Á•É…Ñ¥½¸¡É•ÍÁ½¹Í”¹É•½É‘%°É•ÍÁ½¹Í”¹™½ÉµQ¥Ñ±”°€‰IQˆ¤4(€€€€€€€€€€€ô4(€€€ô4(4(€€€€¼¼€´´´I½±”€˜M•ÑÑ¥¹ÌAÉ•™•É•¹•Ì€´´´4(4(€€€™Õ¸•ÑUÍ•ÉI½±” ¤èUÍ•ÉI½±”ì4(€€€€€€€Ù…°¹…µ”€ôÁÉ•™Ì¹•ÑMÑÉ¥¹œ ‰ÕÍ•É}É½±”ˆ°UÍ•ÉI½±”¹%1}]=I-H¹¹…µ”¤€üèUÍ•ÉI½±”¹%1}]=I-H¹¹…µ”4(€€€€€€€É•ÑÕÉ¸ÑÉäìUÍ•ÉI½±”¹Ù…±Õ•=˜¡¹…µ”¤ô…Ñ €¡”èá•ÁÑ¥½¸¤ìUÍ•ÉI½±”¹%1}]=I-Hô4(€€€ô4(4(€€€™Õ¸Í•ÑUÍ•ÉI½±”¡É½±”èUÍ•ÉI½±”¤ì4(€€€€€€€ÁÉ•™Ì¹•‘¥Ð ¤¹ÁÕÑMÑÉ¥¹œ ‰ÕÍ•É}É½±”ˆ°É½±”¹¹…µ”¤¹…ÁÁ±ä ¤4(€€€€€€€…‘‘Õ‘¥ÑÙ•¹Ð ‰I½±”MÝ¥Ñ ˆ°€‰MåÍÑ•´I½±”ˆ°€‰UÍ•È¡…¹•É½±”Ñ¼€‘íÉ½±”¹‘¥ÍÁ±…å9…µ•ôˆ¤4(€€€ô4(4(€€€™Õ¸¥Í1…É•Q•áÑ5½‘” ¤è	½½±•…¸ì4(€€€€€€€É•ÑÕÉ¸ÁÉ•™Ì¹•Ñ	½½±•…¸ ‰±…É•}Ñ•áÑ}µ½‘”ˆ°ÑÉÕ”¤4(€€€ô4(4(€€€™Õ¸Í•Ñ1…É•Q•áÑ5½‘”¡•¹…‰±•è	½½±•…¸¤ì4(€€€€€€€ÁÉ•™Ì¹•‘¥Ð ¤¹ÁÕÑ	½½±•…¸ ‰±…É•}Ñ•áÑ}µ½‘”ˆ°•¹…‰±•¤¹…ÁÁ±ä ¤4(€€€ô4(4(€€€™Õ¸¥ÍY½¥•AÉ½µÁÑÍ¹…‰±• ¤è	½½±•…¸ì4(€€€€€€€É•ÑÕÉ¸ÁÉ•™Ì¹•Ñ	½½±•…¸ ‰Ù½¥•}ÁÉ½µÁÑÍ}•¹…‰±•ˆ°ÑÉÕ”¤4(€€€ô4(4(€€€™Õ¸Í•ÑY½¥•AÉ½µÁÑÍ¹…‰±•¡•¹…‰±•è	½½±•…¸¤ì4(€€€€€€€ÁÉ•™Ì¹•‘¥Ð ¤¹ÁÕÑ	½½±•…¸ ‰Ù½¥•}ÁÉ½µÁÑÍ}•¹…‰±•ˆ°•¹…‰±•¤¹…ÁÁ±ä ¤4(€€€ô4(4(€€€€¼¼€´´´MÕÉÙ•äI•ÍÁ½¹Í•ÌA•ÉÍ¥ÍÑ•¹”€´´´4(4(€€€Må¹¡É½¹¥é•4(€€€™Õ¸•Ñ±±I•ÍÁ½¹Í•Ì ¤è1¥ÍÐñMÕÉÙ•åI•ÍÁ½¹Í”øì4(€€€€€€€É•ÑÕÉ¸ÑÉäì4(€€€€€€€€€€€Ù…°½¹Ñ•¹Ð€ôÉ•ÍÁ½¹Í•Í¥±”¹É•…‘Q•áÐ ¤4(€€€€€€€€€€€¥˜€¡½¹Ñ•¹Ð¹¥Í	±…¹¬ ¤¤É•ÑÕÉ¸•µÁÑå1¥ÍÐ ¤4(€€€€€€€€€€€Ù…°©Í½¹ÉÉ…ä€ô)M=9ÉÉ…ä¡½¹Ñ•¹Ð¤4(€€€€€€€€€€€Ù…°±¥ÍÐ€ôµÕÑ…‰±•1¥ÍÑ=˜ñMÕÉÙ•åI•ÍÁ½¹Í”ø ¤4(€€€€€€€€€€€™½È€¡¤¥¸€ÀÕ¹Ñ¥°©Í½¹ÉÉ…ä¹±•¹Ñ  ¤¤ì4(€€€€€€€€€€€€€€€Ù…°½‰¨€ô©Í½¹ÉÉ…ä¹•Ñ)M=9=‰©•Ð¡¤¤4(€€€€€€€€€€€€€€€±¥ÍÐ¹…‘¡©Í½¹=‰©•ÑQ½I•ÍÁ½¹Í”¡½‰¨¤¤4(€€€€€€€€€€€ô4(€€€€€€€€€€€±¥ÍÐ¹Í½ÉÑ•‘	å•Í•¹‘¥¹œì¥Ð¹ÕÁ‘…Ñ•‘Ðô4(€€€€€€€ô…Ñ €¡”èá•ÁÑ¥½¸¤ì4(€€€€€€€€€€€Ñ¡É½Ü%±±•…±MÑ…Ñ•á•ÁÑ¥½¸ ‰MÕÉÙ•ä‘…Ñ„½Õ±¹½Ð‰”É•…¸Q¡”½É¥¥¹…°™¥±”Ý…Ì±•™ÐÕ¹Ñ½Õ¡•¸ˆ°”¤4(€€€€€€€ô4(€€€ô4(4(€€€Må¹¡É½¹¥é•4(€€€™Õ¸•ÑI•ÍÁ½¹Í•	å%¡É•½É‘%èMÑÉ¥¹œ¤èMÕÉÙ•åI•ÍÁ½¹Í”üì4(€€€€€€€É•ÑÕÉ¸•Ñ±±I•ÍÁ½¹Í•Ì ¤¹™¥¹ì¥Ð¹É•½É‘%€ôôÉ•½É‘%ô4(€€€ô4(4(€€€Må¹¡É½¹¥é•4(€€€™Õ¸Í…Ù•I•ÍÁ½¹Í”¡É•ÍÁ½¹Í”èMÕÉÙ•åI•ÍÁ½¹Í”¤èMÕÉÙ•åI•ÍÁ½¹Í”ì4(€€€€€€€Ù…°ÕÉÉ•¹Ñ1¥ÍÐ€ô•Ñ±±I•ÍÁ½¹Í•Ì ¤¹Ñ½5ÕÑ…‰±•1¥ÍÐ ¤4(€€€€€€€Ù…°¥¹‘•à€ôÕÉÉ•¹Ñ1¥ÍÐ¹¥¹‘•á=™¥ÉÍÐì¥Ð¹É•½É‘%€ôôÉ•ÍÁ½¹Í”¹É•½É‘%ô4(€€€€€€€€4(€€€€€€€Ù…°ÕÁ‘…Ñ•‘I•ÍÁ½¹Í”€ôÉ•ÍÁ½¹Í”¹½Áä 4(€€€€€€€€€€€ÕÁ‘…Ñ•‘Ð€ôMåÍÑ•´¹ÕÉÉ•¹ÑQ¥µ•5¥±±¥Ì ¤°4(€€€€€€€€€€€±¥•¹ÑY•ÉÍ¥½¸€ôÉ•ÍÁ½¹Í”¹±¥•¹ÑY•ÉÍ¥½¸€¬€Ä4(€€€€€€€€¤4(4(€€€€€€€¥˜€¡¥¹‘•à€øô€À¤ì4(€€€€€€€€€€€ÕÉÉ•¹Ñ1¥ÍÑm¥¹‘•át€ôÕÁ‘…Ñ•‘I•ÍÁ½¹Í”4(€€€€€€€ô•±Í”ì4(€€€€€€€€€€€ÕÉÉ•¹Ñ1¥ÍÐ¹…‘¡ÕÁ‘…Ñ•‘I•ÍÁ½¹Í”¤4(€€€€€€€ô4(4(€€€€€€€Í…Ù•I•ÍÁ½¹Í•ÍQ½¥Í¬¡ÕÉÉ•¹Ñ1¥ÍÐ¤4(4(€€€€€€€€¼¼EÕ•Õ”Íå¹Œ½Á•É…Ñ¥½¸¥˜ÍÕ‰µ¥ÑÑ•€¡½ÈÕÁ‘…Ñ”ÅÕ•Õ”¤4(€€€€€€€¥˜€¡ÕÁ‘…Ñ•‘I•ÍÁ½¹Í”¹¥Í½µÁ±•Ñ•€˜˜ÕÁ‘…Ñ•‘I•ÍÁ½¹Í”¹Íå¹MÑ…ÑÕÌ€ôôMå¹MÑ…ÑÕÌ¹A9%9}Me9¤ì4(€€€€€€€€€€€ÅÕ•Õ•Må¹=Á•É…Ñ¥½¸ 4(€€€€€€€€€€€€€€€É•½É‘%€ôÕÁ‘…Ñ•‘I•ÍÁ½¹Í”¹É•½É‘%°4(€€€€€€€€€€€€€€€™½ÉµQ¥Ñ±”€ôÕÁ‘…Ñ•‘I•ÍÁ½¹Í”¹™½ÉµQ¥Ñ±”°4(€€€€€€€€€€€€€€€½ÁQåÁ”€ô¥˜€¡¥¹‘•à€øô€À¤€‰UAQˆ•±Í”€‰IQˆ4(€€€€€€€€€€€€¤4(€€€€€€€ô4(4(€€€€€€€…‘‘Õ‘¥ÑÙ•¹Ð 4(€€€€€€€€€€€…Ñ¥½¸€ô¥˜€¡ÕÁ‘…Ñ•‘I•ÍÁ½¹Í”¹¥Í½µÁ±•Ñ•¤€‰MÕÉÙ•äMÕ‰µ¥ÑÑ•ˆ•±Í”€‰É…™ÐM…Ù•ˆ°4(€€€€€€€€€€€É•Í½ÕÉ”€ôÕÁ‘…Ñ•‘I•ÍÁ½¹Í”¹™½ÉµQ¥Ñ±”°4(€€€€€€€€€€€‘•Ñ…¥±Ì€ô€‰I•½É%è€‘íÕÁ‘…Ñ•‘I•ÍÁ½¹Í”¹É•½É‘%‘ô°MÑ…ÑÕÌè€‘íÕÁ‘…Ñ•‘I•ÍÁ½¹Í”¹Íå¹MÑ…ÑÕÍôˆ4(€€€€€€€€¤4(4(€€€€€€€É•ÑÕÉ¸ÕÁ‘…Ñ•‘I•ÍÁ½¹Í”4(€€€ô4(4(€€€Må¹¡É½¹¥é•4(€€€™Õ¸ÕÁ‘…Ñ•I•ÍÁ½¹Í•Må¹MÑ…ÑÕÌ¡É•½É‘%èMÑÉ¥¹œ°ÍÑ…ÑÕÌèMå¹MÑ…ÑÕÌ°•ÉËÝ4¶‰žËkºwµç@€€€€€€€€€€€€•ÉÉ½É5•ÍÍ…”€ô¥˜€¡½‰¨¹¡…Ì ‰•ÉÉ½É5•ÍÍ…”ˆ¤¤½‰¨¹•ÑMÑÉ¥¹œ ‰•ÉÉ½É5•ÍÍ…”ˆ¤•±Í”¹Õ±°4(€€€€€€€€€€€€€€€€€€€€¤4(€€€€€€€€€€€€€€€€¤4(€€€€€€€€€€€ô4(€€€€€€€€€€€±¥ÍÐ4(€€€€€€€ô…Ñ €¡”èá•ÁÑ¥½¸¤ì4(€€€€€€€€€€€Ñ¡É½Ü%±±•…±MÑ…Ñ•á•ÁÑ¥½¸ ‰Q¡”Íå¹ŒÅÕ•Õ”½Õ±¹½Ð‰”É•…¸Q¡”½É¥¥¹…°™¥±”Ý…Ì±•™ÐÕ¹Ñ½Õ¡•¸ˆ°”¤4(€€€€€€€ô4(€€€ô4(4(€€€Må¹¡É½¹¥é•4(€€€™Õ¸ÅÕ•Õ•Må¹=Á•É…Ñ¥½¸¡É•½É‘%èMÑÉ¥¹œ°™½ÉµQ¥Ñ±”èMÑÉ¥¹œ°½ÁQåÁ”èMÑÉ¥¹œ¤ì4(€€€€€€€Ù…°½ÁÌ€ô•Ñ±±Må¹=Á•É…Ñ¥½¹Ì ¤¹Ñ½5ÕÑ…‰±•1¥ÍÐ ¤4(€€€€€€€½ÁÌ¹É•µ½Ù•±°ì¥Ð¹É•½É‘%€ôôÉ•½É‘%ô€¼¼-••À±…Ñ•ÍÐÍÑ…Ñ”½Á•É…Ñ¥½¸4(€€€€€€€½ÁÌ¹…‘ 4(€€€€€€€€€€€Må¹=Á•É…Ñ¥½¸ 4(€€€€€€€€€€€€€€€É•½É‘%€ôÉ•½É‘%°4(€€€€€€€€€€€€€€€™½ÉµQ¥Ñ±”€ô™½ÉµQ¥Ñ±”°4(€€€€€€€€€€€€€€€½Á•É…Ñ¥½¹QåÁ”€ô½ÁQåÁ”°4(€€€€€€€€€€€€€€€ÍÑ…ÑÕÌ€ôMå¹MÑ…ÑÕÌ¹A9%9}Me94(€€€€€€€€€€€€¤4(€€€€€€€€¤4(€€€€€€€Í…Ù•=Á•É…Ñ¥½¹ÍQ½¥Í¬¡½ÁÌ¤4(€€€ô4(4(€€€Må¹¡É½¹¥é•4(€€€™Õ¸Í…Ù•=Á•É…Ñ¥½¹ÍQ½¥Í¬¡½ÁÌè1¥ÍÐñMå¹=Á•É…Ñ¥½¸ø¤ì4(€€€€€€€Ù…°©Í½¹ÉÉ…ä€ô)M=9ÉÉ…ä ¤4(€€€€€€€½ÁÌ¹™½É… ì½À€´ø4(€€€€€€€€€€€Ù…°½‰¨€ô)M=9=‰©•Ð ¤¹…ÁÁ±äì4(€€€€€€€€€€€€€€€ÁÕÐ ‰½Á•É…Ñ¥½¹%ˆ°½À¹½Á•É…Ñ¥½¹%¤4(€€€€€€€€€€€€€€€ÁÕÐ ‰É•½É‘%ˆ°½À¹É•½É‘%¤4(€€€€€€€€€€€€€€€ÁÕÐ ‰™½ÉµQ¥Ñ±”ˆ°½À¹™½ÉµQ¥Ñ±”¤4(€€€€€€€€€€€€€€€ÁÕÐ ‰½Á•É…Ñ¥½¹QåÁ”ˆ°½À¹½Á•É…Ñ¥½¹QåÁ”¤4(€€€€€€€€€€€€€€€ÁÕÐ ‰Ñ¥µ•ÍÑ…µÀˆ°½À¹Ñ¥µ•ÍÑ…µÀ¤4(€€€€€€€€€€€€€€€ÁÕÐ ‰ÍÑ…ÑÕÌˆ°½À¹ÍÑ…ÑÕÌ¹¹…µ”¤4(€€€€€€€€€€€€€€€ÁÕÐ ‰É•ÑÉå½Õ¹Ðˆ°½À¹É•ÑÉå½Õ¹Ð¤4(€€€€€€€€€€€€€€€¥˜€¡½À¹•ÉÉ½É5•ÍÍ…”€„ô¹Õ±°¤ÁÕÐ ‰•ÉÉ½É5•ÍÍ…”ˆ°½À¹•ÉÉ½É5•ÍÍ…”¤4(€€€€€€€€€€€ô4(€€€€€€€€€€€©Í½¹ÉÉ…ä¹ÁÕÐ¡½‰¨¤4(€€€€€€€ô4(€€€€€€€ÝÉ¥Ñ•Ñ½µ¥…±±ä¡½Á•É…Ñ¥½¹Í¥±”°©Í½¹ÉÉ…ä¹Ñ½MÑÉ¥¹œ È¤¤4(€€€ô4(4(€€€€¼¼€´´´Õ‘¥Ð1½œA•ÉÍ¥ÍÑ•¹”€´´´4(4(€€€Må¹¡É½¹¥é•4(€€€™Õ¸•ÑÕ‘¥ÑÙ•¹ÑÌ ¤è1¥ÍÐñÕ‘¥ÑÙ•¹Ðøì4(€€€€€€€É•ÑÕÉ¸ÑÉäì4(€€€€€€€€€€€Ù…°½¹Ñ•¹Ð€ô…Õ‘¥Ñ¥±”¹É•…‘Q•áÐ ¤4(€€€€€€€€€€€¥˜€¡½¹Ñ•¹Ð¹¥Í	±…¹¬ ¤¤É•ÑÕÉ¸•µÁÑå1¥ÍÐ ¤4(€€€€€€€€€€€Ù…°©Í½¹ÉÉ…ä€ô)M=9ÉÉ…ä¡½¹Ñ•¹Ð¤4(€€€€€€€€€€€Ù…°±¥ÍÐ€ôµÕÑ…‰±•1¥ÍÑ=˜ñÕ‘¥ÑÙ•¹Ðø ¤4(€€€€€€€€€€€™½È€¡¤¥¸€ÀÕ¹Ñ¥°©Í½¹ÉÉ…ä¹±•¹Ñ  ¤¤ì4(€€€€€€€€€€€€€€€Ù…°½‰¨€ô©Í½¹ÉÉ…ä¹•Ñ)M=9=‰©•Ð¡¤¤4(€€€€€€€€€€€€€€€±¥ÍÐ¹…‘ 4(€€€€€€€€€€€€€€€€€€€Õ‘¥ÑÙ•¹Ð 4(€€€€€€€€€€€€€€€€€€€€€€€¥€ô½‰¨¹½ÁÑMÑÉ¥¹œ ‰¥ˆ°UU%¹É…¹‘½µUU% ¤¹Ñ½MÑÉ¥¹œ ¤¤°4(€€€€€€€€€€€€€€€€€€€€€€€Ñ¥µ•ÍÑ…µÀ€ô½‰¨¹½ÁÑ1½¹œ ‰Ñ¥µ•ÍÑ…µÀˆ°MåÍÑ•´¹ÕÉÉ•¹ÑQ¥µ•5¥±±¥Ì ¤¤°4(€€€€€€€€€€€€€€€€€€€€€€€…Ñ½È€ô½‰¨¹½ÁÑMÑÉ¥¹œ ‰…Ñ½Èˆ°€‰¥•±]½É­•Èˆ¤°4(€€€€€€€€€€€€€€€€€€€€€€€…Ñ¥½¸€ô½‰¨¹•ÑMÑÉ¥¹œ ‰…Ñ¥½¸ˆ¤°4(€€€€€€€€€€€€€€€€€€€€€€€É•Í½ÕÉ”€ô½‰¨¹•ÑMÑÉ¥¹œ ‰É•Í½ÕÉ”ˆ¤°4(€€€€€€€€€€€€€€€€€€€€€€€‘•Ñ…¥±Ì€ô½‰¨¹•ÑMÑÉ¥¹œ ‰‘•Ñ…¥±Ìˆ¤4(€€€€€€€€€€€€€€€€€€€€¤4(€€€€€€€€€€€€€€€€¤4(€€€€€€€€€€€ô4(€€€€€€€€€€€±¥ÍÐ¹Í½ÉÑ•‘	å•Í•¹‘¥¹œì¥Ð¹Ñ¥µ•ÍÑ…µÀô4(€€€€€€€ô…Ñ €¡”èá•ÁÑ¥½¸¤ì4(€€€€€€€€€€€Ñ¡É½Ü%±±•…±MÑ…Ñ•á•ÁÑ¥½¸ ‰Q¡”±½…°…Õ‘¥Ð±½œ½Õ±¹½Ð‰”É•…¸Q¡”½É¥¥¹…°™¥±”Ý…Ì±•™ÐÕ¹Ñ½Õ¡•¸ˆ°”¤4(€€€€€€€ô4(€€€ô4(4(€€€Må¹¡É½¹¥é•4(€€€™Õ¸…‘‘Õ‘¥ÑÙ•¹Ð¡…Ñ¥½¸èMÑÉ¥¹œ°É•Í½ÕÉ”èMÑÉ¥¹œ°‘•Ñ…¥±ÌèMÑÉ¥¹œ¤ì4(€€€€€€€Ù…°•Ù•¹ÑÌ€ô•ÑÕ‘¥ÑÙ•¹ÑÌ ¤¹Ñ½5ÕÑ…‰±•1¥ÍÐ ¤4(€€€€€€€Ù…°•Ù•¹Ð€ôÕ‘¥ÑÙ•¹Ð 4(€€€€€€€€€€€…Ñ½È€ô•ÑUÍ•ÉI½±” ¤¹‘¥ÍÁ±…å9…µ”°4(€€€€€€€€€€€…Ñ¥½¸€ô…Ñ¥½¸°4(€€€€€€€€€€€É•Í½ÕÉ”€ôÉ•Í½ÕÉ”°4(€€€€€€€€€€€‘•Ñ…¥±Ì€ô‘•Ñ…¥±Ì4(€€€€€€€€¤4(€€€€€€€•Ù•¹ÑÌ¹…‘ À°•Ù•¹Ð¤4(€€€€€€€Í…Ù•Õ‘¥ÑÙ•¹ÑÍQ½¥Í¬¡•Ù•¹ÑÌ¹Ñ…­” ÄÀÀ¤¤€¼¼-••À±…ÍÐ€ÄÀÀ•Ù•¹ÑÌ4(€€€ô4(4(€€€ÁÉ¥Ù…Ñ”™Õ¸Í…Ù•Õ‘¥ÑÙ•¹ÑÍQ½¥Í¬¡•Ù•¹ÑÌè1¥ÍÐñÕ‘¥ÑÙ•¹Ðø¤ì4(€€€€€€€Ù…°©Í½¹ÉÉ…ä€ô)M=9ÉÉ…ä ¤4(€€€€€€€•Ù•¹ÑÌ¹™½É… ì•Ø€´ø4(€€€€€€€€€€€Ù…°½‰¨€ô)M=9=‰©•Ð ¤¹…ÁÁ±äì4(€€€€€€€€€€€€€€€ÁÕÐ ‰¥ˆ°•Ø¹¥¤4(€€€€€€€€€€€€€€€ÁÕÐ ‰Ñ¥µ•ÍÑ…µÀˆ°•Ø¹Ñ¥µ•ÍÑ…µÀ¤4(€€€€€€€€€€€€€€€ÁÕÐ ‰…Ñ½Èˆ°•Ø¹…Ñ½È¤4(€€€€€€€€€€€€€€€ÁÕÐ ‰…Ñ¥½¸ˆ°•Ø¹…Ñ¥½¸¤4(€€€€€€€€€€€€€€€ÁÕÐ ‰É•Í½ÕÉ”ˆ°•Ø¹É•Í½ÕÉ”¤4(€€€€€€€€€€€€€€€ÁÕÐ ‰‘•Ñ…¥±Ìˆ°•Ø¹‘•Ñ…¥±Ì¤4(€€€€€€€€€€€ô4(€€€€€€€€€€€©Í½¹ÉÉ…ä¹ÁÕÐ¡½‰¨¤4(€€€€€€€ô4(€€€€€€€ÝÉ¥Ñ•Ñ½µ¥…±±ä¡…Õ‘¥Ñ¥±”°©Í½¹ÉÉ…ä¹Ñ½MÑÉ¥¹œ È¤¤4(€€€ô4(4(€€€ÁÉ¥Ù…Ñ”™Õ¸ÝÉ¥Ñ•Ñ½µ¥…±±ä¡™¥±”è¥±”°½¹Ñ•¹ÑÌèMÑÉ¥¹œ¤ì4(€€€€€€€Ù…°…Ñ½µ¥¥±”€ôÑ½µ¥¥±”¡™¥±”¤4(€€€€€€€Ù…°ÍÑÉ•…´€ô…Ñ½µ¥¥±”¹ÍÑ…ÉÑ]É¥Ñ” ¤4(€€€€€€€ÑÉäì4(€€€€€€€€€€€ÍÑÉ•…´¹ÝÉ¥Ñ”¡½¹Ñ•¹ÑÌ¹Ñ½	åÑ•ÉÉ…ä¡¡…ÉÍ•ÑÌ¹UQ|à¤¤4(€€€€€€€€€€€…Ñ½µ¥¥±”¹™¥¹¥Í¡]É¥Ñ”¡ÍÑÉ•…´¤4(€€€€€€€ô…Ñ €¡•ÉÉ½Èèá•ÁÑ¥½¸¤ì4(€€€€€€€€€€€…Ñ½µ¥¥±”¹™…¥±]É¥Ñ”¡ÍÑÉ•…´¤4(€€€€€€€€€€€Ñ¡É½Ü%±±•…±MÑ…Ñ•á•ÁÑ¥½¸ ‰1½…°‘…Ñ„½Õ±¹½Ð‰”Í…Ù•¸A±•…Í”­••À¥•±‘Må¹Œ½Á•¸…¹ÑÉä……¥¸¸ˆ°•ÉÉ½È¤4(€€€€€€€ô4(€€€ô4(4(€€€€¼¼€´´´I•Í•ÐMÑ½É…”€´´´4(4(€€€Må¹¡É½¹¥é•4(€€€™Õ¸±•…É±±…Ñ„ ¤ì4(€€€€€€€Í…Ù•I•ÍÁ½¹Í•ÍQ½¥Í¬¡•µÁÑå1¥ÍÐ ¤¤4(€€€€€€€Í…Ù•=Á•É…Ñ¥½¹ÍQ½¥Í¬¡•µÁÑå1¥ÍÐ ¤¤4(€€€€€€€Í…Ù•Õ‘¥ÑÙ•¹ÑÍQ½¥Í¬¡•µÁÑå1¥ÍÐ ¤¤4(€€€€€€€…ÑÑ…¡µ•¹ÑÍ¥È¹±¥ÍÑ¥±•Ì ¤ü¹™½É… ì¥Ð¹‘•±•Ñ” ¤ô4(€€€€€€€…‘‘Õ‘¥ÑÙ•¹Ð ‰MåÍÑ•´MÑ½É…”I•Í•Ðˆ°€‰…Ñ…‰…Í”ˆ°€‰±°±½…°™¥•±‘…Ñ„±•…É•ˆ¤4(€€€ô4(4(€€€€¼¼€´´´)M=8½¹Ù•ÉÑ•ÉÌ€´´´4(4(€€€ÁÉ¥Ù…Ñ”™Õ¸É•ÍÁ½¹Í•Q½)Í½¹=‰©•Ð¡É•ÌèMÕÉÙ•åI•ÍÁ½¹Í”¤è)M=9=‰©•Ðì4(€€€€€€€É•ÑÕÉ¸)M=9=‰©•Ð ¤¹…ÁÁ±äì4(€€€€€€€€€€€ÁÕÐ ‰É•½É‘%ˆ°É•Ì¹É•½É‘%¤4(€€€€€€€€€€€ÁÕÐ ‰™½Éµ%ˆ°É•Ì¹™½Éµ%¤4(€€€€€€€€€€€ÁÕÐ ‰™½ÉµQ¥Ñ±”ˆ°É•Ì¹™½ÉµQ¥Ñ±”¤4(€€€€€€€€€€€ÁÕÐ ‰™½ÉµY•ÉÍ¥½¸ˆ°É•Ì¹™½ÉµY•ÉÍ¥½¸¤4(€€€€€€€€€€€ÁÕÐ ‰Íå¹MÑ…ÑÕÌˆ°É•Ì¹Íå¹MÑ…ÑÕÌ¹¹…µ”¤4(€€€€€€€€€€€ÁÕÐ ‰ÕÉÉ•¹ÑM•Ñ¥½¹%¹‘•àˆ°É•Ì¹ÕÉÉ•¹ÑM•Ñ¥½¹%¹‘•à¤4(€€€€€€€€€€€ÁÕÐ ‰¥Í½µÁ±•Ñ•ˆ°É•Ì¹¥Í½µÁ±•Ñ•¤4(€€€€€€€€€€€ÁÕÐ ‰É•…Ñ•‘Ðˆ°É•Ì¹É•…Ñ•‘Ð¤4(€€€€€€€€€€€ÁÕÐ ‰ÕÁ‘…Ñ•‘Ðˆ°É•Ì¹ÕÁ‘…Ñ•‘Ð¤4(€€€€€€€€€€€ÁÕÐ ‰±¥•¹ÑY•ÉÍ¥½¸ˆ°É•Ì¹±¥•¹ÑY•ÉÍ¥½¸¤4(€€€€€€€€€€€ÁÕÐ ‰Í•ÉÙ•ÉY•ÉÍ¥½¸ˆ°É•Ì¹Í•ÉÙ•ÉY•ÉÍ¥½¸¤4(€€€€€€€€€€€ÁÕÐ ‰É•…Ñ•‘	å]½É­•Èˆ°É•Ì¹É•…Ñ•‘	å]½É­•È¤4(€€€€€€€€€€€¥˜€¡É•Ì¹Íå¹ÉÉ½ÉI•…Í½¸€„ô¹Õ±°¤ÁÕÐ ‰Íå¹ÉÉ½ÉI•…Í½¸ˆ°É•Ì¹Íå¹ÉÉ½ÉI•…Í½¸¤4(4(€€€€€€€€€€€Ù…°…¹ÍÝ•ÉÍ=‰¨€ô)M=9=‰©•Ð ¤4(€€€€€€€€€€€É•Ì¹…¹ÍÝ•ÉÌ¹™½É… ì€¡¬°Ø¤€´ø…¹ÍÝ•ÉÍ=‰¨¹ÁÕÐ¡¬°Ø¤ô4(€€€€€€€€€€€ÁÕÐ ‰…¹ÍÝ•ÉÌˆ°…¹ÍÝ•ÉÍ=‰¨¤4(4(€€€€€€€€€€€Ù…°…ÑÑ…¡ÉÉ…ä€ô)M=9ÉÉ…ä ¤4(€€€€€€€€€€€É•Ì¹…ÑÑ…¡µ•¹ÑÌ¹™½É… ì…ÑÑ…¡ÉÉ…ä¹ÁÕÐ¡¥Ð¤ô4(€€€€€€€€€€€ÁÕÐ ‰…ÑÑ…¡µ•¹ÑÌˆ°…ÑÑ…¡ÉÉ…ä¤4(€€€€€€€ô4(€€€ô4(4(€€€ÁÉ¥Ù…Ñ”™Õ¸©Í½¹=‰©•ÑQ½I•ÍÁ½¹Í”¡½‰¨è)M=9=‰©•Ð¤èMÕÉÙ•åI•ÍÁ½¹Í”ì4(€€€€€€€Ù…°…¹ÍÝ•ÉÍ5…À€ôµÕÑ…‰±•5…Á=˜ñMÑÉ¥¹œ°MÑÉ¥¹œø ¤4(€€€€€€€Ù…°…¹ÍÝ•ÉÍ=‰¨€ô½‰¨¹½ÁÑ)M=9=‰©•Ð ‰…¹ÍÝ•ÉÌˆ¤4(€€€€€€€…¹ÍÝ•ÉÍ=‰¨ü¹­•åÌ ¤ü¹™½É… ì¬€´ø…¹ÍÝ•ÉÍ5…Ám­t€ô…¹ÍÝ•ÉÍ=‰¨¹•ÑMÑÉ¥¹œ¡¬¤ô4(4(€€€€€€€Ù…°…ÑÑ…¡1¥ÍÐ€ôµÕÑ…‰±•1¥ÍÑ=˜ñMÑÉ¥¹œø ¤4(€€€€€€€Ù…°…ÑÑ…¡ÉÉ…ä€ô½‰¨¹½ÁÑ)M=9ÉÉ…ä ‰…ÑÑ…¡µ•¹ÑÌˆ¤4(€€€€€€€¥˜€¡…ÑÑ…¡ÉÉ…ä€„ô¹Õ±°¤ì4(€€€€€€€€€€€™½È€¡¤¥¸€ÀÕ¹Ñ¥°…ÑÑ…¡ÉÉ…ä¹±•¹Ñ  ¤¤ì4(€€€€€€€€€€€€€€€…ÑÑ…¡1¥ÍÐ¹…‘¡…ÑÑ…¡ÉÉ…ä¹•ÑMÑÉ¥¹œ¡¤¤¤4(€€€€€€€€€€€ô4(€€€€€€€ô4(4(€€€€€€€É•ÑÕÉ¸MÕÉÙ•åI•ÍÁ½¹Í” 4(€€€€€€€€€€€É•½É‘%€ô½‰¨¹•ÑMÑÉ¥¹œ ‰É•½É‘%ˆ¤°4(€€€€€€€€€€€™½Éµ%€ô½‰¨¹•ÑMÑÉ¥¹œ ‰™½Éµ%ˆ¤°4(€€€€€€€€€€€™½ÉµQ¥Ñ±”€ô½‰¨¹½ÁÑMÑÉ¥¹œ ‰™½ÉµQ¥Ñ±”ˆ°€‰MÕÉÙ•äˆ¤°4(€€€€€€€€€€€™½ÉµY•ÉÍ¥½¸€ô½‰¨¹½ÁÑ%¹Ð ‰™½ÉµY•ÉÍ¥½¸ˆ°€Ä¤°4(€€€€€€€€€€€…¹ÍÝ•ÉÌ€ô…¹ÍÝ•ÉÍ5…À°4(€€€€€€€€€€€…ÑÑ…¡µ•¹ÑÌ€ô…ÑÑ…¡1¥ÍÐ°4(€€€€€€€€€€€Íå¹MÑ…ÑÕÌ€ôÑÉäìMå¹MÑ…ÑÕÌ¹Ù…±Õ•=˜¡½‰¨¹•ÑMÑÉ¥¹œ ‰Íå¹MÑ…ÑÕÌˆ¤¤ô…Ñ €¡”èá•ÁÑ¥½¸¤ìMå¹MÑ…ÑÕÌ¹IPô°4(€€€€€€€€€€€ÕÉÉ•¹ÑM•Ñ¥½¹%¹‘•à€ô½‰¨¹½ÁÑ%¹Ð ‰ÕÉÉ•¹ÑM•Ñ¥½¹%¹‘•àˆ°€À¤°4(€€€€€€€€€€€¥Í½µÁ±•Ñ•€ô½‰¨¹½ÁÑ	½½±•…¸ ‰¥Í½µÁ±•Ñ•ˆ°™…±Í”¤°4(€€€€€€€€€€€É•…Ñ•‘Ð€ô½‰¨¹½ÁÑ1½¹œ ‰É•…Ñ•‘Ðˆ°MåÍÑ•´¹ÕÉÉ•¹ÑQ¥µ•5¥±±¥Ì ¤¤°4(€€€€€€€€€€€ÕÁ‘…Ñ•‘Ð€ô½‰¨¹½ÁÑ1½¹œ ‰ÕÁ‘…Ñ•‘Ðˆ°MåÍÑ•´¹ÕÉÉ•¹ÑQ¥µ•5¥±±¥Ì ¤¤°4(€€€€€€€€€€€±¥•¹ÑY•ÉÍ¥½¸€ô½‰¨¹½ÁÑ%¹Ð ‰±¥•¹ÑY•ÉÍ¥½¸ˆ°€Ä¤°4(€€€€€€€€€€€Í•ÉÙ•ÉY•ÉÍ¥½¸€ô½‰¨¹½ÁÑ%¹Ð ‰Í•ÉÙ•ÉY•ÉÍ¥½¸ˆ°€À¤°4(€€€€€€€€€€€Íå¹ÉÉ½ÉI•…Í½¸€ô¥˜€¡½‰¨¹¡…Ì ‰Íå¹ÉÉ½ÉI•…Í½¸ˆ¤¤½‰¨¹•ÑMÑÉ¥¹œ ‰Íå¹ÉÉ½ÉI•…Í½¸ˆ¤•±Í”¹Õ±°°4(€€€€€€€€€€€É•…Ñ•‘	å]½É­•È€ô½‰¨¹½ÁÑMÑÉ¥¹œ ‰É•…Ñ•‘	å]½É­•Èˆ°€‰¥•±Ý½É­•Èˆ¤4(€€€€€€€€¤4(€€€ô4)ô4
+package com.example.fieldsync.data.local
+
+import android.content.Context
+import android.content.SharedPreferences
+import android.util.AtomicFile
+import com.example.fieldsync.data.models.AuditEvent
+import com.example.fieldsync.data.models.SyncOperation
+import com.example.fieldsync.data.models.SyncStatus
+import com.example.fieldsync.data.models.SurveyResponse
+import com.example.fieldsync.data.models.UserRole
+import org.json.JSONArray
+import org.json.JSONObject
+import java.io.File
+import java.util.UUID
+
+/** Stores survey responses and the sync queue in the app's private files. */
+class LocalDatabaseManager(private val context: Context) {
+
+    private val prefs: SharedPreferences = context.getSharedPreferences("fieldsync_db_prefs", Context.MODE_PRIVATE)
+    private val storageDir: File = File(context.filesDir, "fieldsync_data").apply {
+        if (!exists() && !mkdirs()) error("Unable to create FieldSync storage")
+    }
+    private val attachmentsDir: File = File(context.filesDir, "attachments").apply {
+        if (!exists() && !mkdirs()) error("Unable to create FieldSync attachments storage")
+    }
+
+    private val responsesFile = File(storageDir, "responses.json")
+    private val operationsFile = File(storageDir, "sync_queue.json")
+    private val auditFile = File(storageDir, "audit_log.json")
+    var initializationError: String? = null
+        private set
+
+    init {
+        try {
+            if (!responsesFile.exists()) saveResponsesToDisk(emptyList())
+            if (!operationsFile.exists()) saveOperationsToDisk(emptyList())
+            if (!auditFile.exists()) saveAuditEventsToDisk(emptyList())
+            correctPreviousSimulatedSyncResults()
+            reconcilePendingSubmissions()
+        } catch (error: Exception) {
+            initializationError = error.message ?: "Local FieldSync data could not be initialized."
+        }
+    }
+
+    fun clearInitializationError() {
+        initializationError = null
+    }
+
+    @Synchronized
+    private fun correctPreviousSimulatedSyncResults() {
+        val oldSuccesses = getAllResponses().filter { it.isCompleted && it.syncStatus == SyncStatus.SYNCED }
+        if (oldSuccesses.isEmpty()) return
+
+        val affectedIds = oldSuccesses.mapTo(mutableSetOf()) { it.recordId }
+        val message = "An earlier app version marked this record synced without a server. It remains saved on this device."
+        val operations = getAllSyncOperations().toMutableList()
+        oldSuccesses.forEach { response ->
+            val index = operations.indexOfFirst { it.recordId == response.recordId }
+            if (index >= 0) {
+                operations[index] = operations[index].copy(
+                    status = SyncStatus.SYNC_ERROR,
+                    errorMessage = message
+                )
+            } else {
+                operations += SyncOperation(
+                    recordId = response.recordId,
+                    formTitle = response.formTitle,
+                    operationType = "CREATE",
+                    status = SyncStatus.SYNC_ERROR,
+                    errorMessage = message
+                )
+            }
+        }
+        saveOperationsToDisk(operations)
+        val responses = getAllResponses().map { response ->
+            if (response.recordId in affectedIds) {
+                response.copy(syncStatus = SyncStatus.SYNC_ERROR, syncErrorReason = message, serverVersion = 0)
+            } else response
+        }
+        saveResponsesToDisk(responses)
+        addAuditEvent("Sync Status Corrected", "Local Records", "Reopened ${oldSuccesses.size} record(s) from a previous simulated sync")
+    }
+
+    @Synchronized
+    private fun reconcilePendingSubmissions() {
+        val queuedIds = getAllSyncOperations().mapTo(mutableSetOf()) { it.recordId }
+        getAllResponses()
+            .filter { it.isCompleted && it.syncStatus in setOf(SyncStatus.PENDING_SYNC, SyncStatus.SYNC_ERROR) }
+            .filterNot { it.recordId in queuedIds }
+            .forEach { response ->
+                queueSyncOperation(response.recordId, response.formTitle, "CREATE")
+            }
+    }
+
+    // --- Role & Settings Preferences ---
+
+    fun getUserRole(): UserRole {
+        val name = prefs.getString("user_role", UserRole.FIELD_WORKER.name) ?: UserRole.FIELD_WORKER.name
+        return try { UserRole.valueOf(name) } catch (e: Exception) { UserRole.FIELD_WORKER }
+    }
+
+    fun setUserRole(role: UserRole) {
+        prefs.edit().putString("user_role", role.name).apply()
+        addAuditEvent("Role Switch", "System Role", "User changed role to ${role.displayName}")
+    }
+
+    fun isLargeTextMode(): Boolean {
+        return prefs.getBoolean("large_text_mode", true)
+    }
+
+    fun setLargeTextMode(enabled: Boolean) {
+        prefs.edit().putBoolean("large_text_mode", enabled).apply()
+    }
+
+    fun isVoicePromptsEnabled(): Boolean {
+        return prefs.getBoolean("voice_prompts_enabled", true)
+    }
+
+    fun setVoicePromptsEnabled(enabled: Boolean) {
+        prefs.edit().putBoolean("voice_prompts_enabled", enabled).apply()
+    }
+
+    // --- Survey Responses Persistence ---
+
+    @Synchronized
+    fun getAllResponses(): List<SurveyResponse> {
+        return try {
+            val content = responsesFile.readText()
+            if (content.isBlank()) return emptyList()
+            val jsonArray = JSONArray(content)
+            val list = mutableListOf<SurveyResponse>()
+            for (i in 0 until jsonArray.length()) {
+                val obj = jsonArray.getJSONObject(i)
+                list.add(jsonObjectToResponse(obj))
+            }
+            list.sortedByDescending { it.updatedAt }
+        } catch (e: Exception) {
+            throw IllegalStateException("Survey data could not be read. The original file was left untouched.", e)
+        }
+    }
+
+    @Synchronized
+    fun getResponseById(recordId: String): SurveyResponse? {
+        return getAllResponses().find { it.recordId == recordId }
+    }
+
+    @Synchronized
+    fun saveResponse(response: SurveyResponse): SurveyResponse {
+        val currentList = getAllResponses().toMutableList()
+        val index = currentList.indexOfFirst { it.recordId == response.recordId }
+        
+        val updatedResponse = response.copy(
+            updatedAt = System.currentTimeMillis(),
+            clientVersion = response.clientVersion + 1
+        )
+
+        if (index >= 0) {
+            currentList[index] = updatedResponse
+        } else {
+            currentList.add(updatedResponse)
+        }
+
+        saveResponsesToDisk(currentList)
+
+        // Queue sync operation if submitted (or update queue)
+        if (updatedResponse.isCompleted && updatedResponse.syncStatus == SyncStatus.PENDING_SYNC) {
+            queueSyncOperation(
+                recordId = updatedResponse.recordId,
+                formTitle = updatedResponse.formTitle,
+                opType = if (index >= 0) "UPDATE" else "CREATE"
+            )
+        }
+
+        addAuditEvent(
+            action = if (updatedResponse.isCompleted) "Survey Submitted" else "Draft Saved",
+            resource = updatedResponse.formTitle,
+            details = "Record ID: ${updatedResponse.recordId}, Status: ${updatedResponse.syncStatus}"
+        )
+
+        return updatedResponse
+    }
+
+    @Synchronized
+    fun updateResponseSyncStatus(recordId: String, status: SyncStatus, errorMessage: String? = null) {
+        val currentList = getAllResponses().toMutableList()
+        val index = currentList.indexOfFirst { it.recordId == recordId }
+        if (index >= 0) {
+            val item = currentList[index]
+            val updated = item.copy(
+                syncStatus = status,
+                syncErrorReason = errorMessage,
+                serverVersion = if (status == SyncStatus.SYNCED) item.clientVersion else item.serverVersion,
+                updatedAt = System.currentTimeMillis()
+            )
+            currentList[index] = updated
+            saveResponsesToDisk(currentList)
+        }
+    }
+
+    @Synchronized
+    fun deleteResponse(recordId: String): Boolean {
+        val currentList = getAllResponses()
+        val response = currentList.firstOrNull { it.recordId == recordId } ?: return false
+        if (response.isCompleted) return false
+
+        val remainingResponses = currentList.filterNot { it.recordId == recordId }
+        saveResponsesToDisk(remainingResponses)
+        val ops = getAllSyncOperations().filterNot { it.recordId == recordId }
+        saveOperationsToDisk(ops)
+        addAuditEvent("Record Discarded", "Survey Record", "Deleted record $recordId")
+        return true
+    }
+
+    private fun saveResponsesToDisk(responses: List<SurveyResponse>) {
+        val jsonArray = JSONArray()
+        responses.forEach { jsonArray.put(responseToJsonObject(it)) }
+        writeAtomically(responsesFile, jsonArray.toString(2))
+    }
+
+    // --- Sync Queue Persistence ---
+
+    @Synchronized
+    fun getAllSyncOperations(): List<SyncOperation> {
+        return try {
+            val content = operationsFile.readText()
+            if (content.isBlank()) return emptyList()
+            val jsonArray = JSONArray(content)
+            val list = mutableListOf<SyncOperation>()
+            for (i in 0 until jsonArray.length()) {
+                val obj = jsonArray.getJSONObject(i)
+                list.add(
+                    SyncOperation(
+                        operationId = obj.optString("operationId", UUID.randomUUID().toString()),
+                        recordId = obj.getString("recordId"),
+                        formTitle = obj.optString("formTitle", "Survey"),
+                        operationType = obj.optString("operationType", "CREATE"),
+                        timestamp = obj.optLong("timestamp", System.currentTimeMillis()),
+                        status = try { SyncStatus.valueOf(obj.optString("status", SyncStatus.PENDING_SYNC.name)) } catch (e: Exception) { SyncStatus.PENDING_SYNC },
+                        retryCount = obj.optInt("retryCount", 0),
+                        errorMessage = if (obj.has("errorMessage")) obj.getString("errorMessage") else null
+                    )
+                )
+            }
+            list
+        } catch (e: Exception) {
+            throw IllegalStateException("The sync queue could not be read. The original file was left untouched.", e)
+        }
+    }
+
+    @Synchronized
+    fun queueSyncOperation(recordId: String, formTitle: String, opType: String) {
+        val ops = getAllSyncOperations().toMutableList()
+        ops.removeAll { it.recordId == recordId } // Keep latest state operation
+        ops.add(
+            SyncOperation(
+                recordId = recordId,
+                formTitle = formTitle,
+                operationType = opType,
+                status = SyncStatus.PENDING_SYNC
+            )
+        )
+        saveOperationsToDisk(ops)
+    }
+
+    @Synchronized
+    fun saveOperationsToDisk(ops: List<SyncOperation>) {
+        val jsonArray = JSONArray()
+        ops.forEach { op ->
+            val obj = JSONObject().apply {
+                put("operationId", op.operationId)
+                put("recordId", op.recordId)
+                put("formTitle", op.formTitle)
+                put("operationType", op.operationType)
+                put("timestamp", op.timestamp)
+                put("status", op.status.name)
+                put("retryCount", op.retryCount)
+                if (op.errorMessage != null) put("errorMessage", op.errorMessage)
+            }
+            jsonArray.put(obj)
+        }
+        writeAtomically(operationsFile, jsonArray.toString(2))
+    }
+
+    // --- Audit Log Persistence ---
+
+    @Synchronized
+    fun getAuditEvents(): List<AuditEvent> {
+        return try {
+            val content = auditFile.readText()
+            if (content.isBlank()) return emptyList()
+            val jsonArray = JSONArray(content)
+            val list = mutableListOf<AuditEvent>()
+            for (i in 0 until jsonArray.length()) {
+                val obj = jsonArray.getJSONObject(i)
+                list.add(
+                    AuditEvent(
+                        id = obj.optString("id", UUID.randomUUID().toString()),
+                        timestamp = obj.optLong("timestamp", System.currentTimeMillis()),
+                        actor = obj.optString("actor", "Field Worker"),
+                        action = obj.getString("action"),
+                        resource = obj.getString("resource"),
+                        details = obj.getString("details")
+                    )
+                )
+            }
+            list.sortedByDescending { it.timestamp }
+        } catch (e: Exception) {
+            throw IllegalStateException("The local audit log could not be read. The original file was left untouched.", e)
+        }
+    }
+
+    @Synchronized
+    fun addAuditEvent(action: String, resource: String, details: String) {
+        val events = getAuditEvents().toMutableList()
+        val event = AuditEvent(
+            actor = getUserRole().displayName,
+            action = action,
+            resource = resource,
+            details = details
+        )
+        events.add(0, event)
+        saveAuditEventsToDisk(events.take(100)) // Keep last 100 events
+    }
+
+    private fun saveAuditEventsToDisk(events: List<AuditEvent>) {
+        val jsonArray = JSONArray()
+        events.forEach { ev ->
+            val obj = JSONObject().apply {
+                put("id", ev.id)
+                put("timestamp", ev.timestamp)
+                put("actor", ev.actor)
+                put("action", ev.action)
+                put("resource", ev.resource)
+                put("details", ev.details)
+            }
+            jsonArray.put(obj)
+        }
+        writeAtomically(auditFile, jsonArray.toString(2))
+    }
+
+    private fun writeAtomically(file: File, contents: String) {
+        val atomicFile = AtomicFile(file)
+        val stream = atomicFile.startWrite()
+        try {
+            stream.write(contents.toByteArray(Charsets.UTF_8))
+            atomicFile.finishWrite(stream)
+        } catch (error: Exception) {
+            atomicFile.failWrite(stream)
+            throw IllegalStateException("Local data could not be saved. Please keep FieldSync open and try again.", error)
+        }
+    }
+
+    // --- Reset Storage ---
+
+    @Synchronized
+    fun clearAllData() {
+        saveResponsesToDisk(emptyList())
+        saveOperationsToDisk(emptyList())
+        saveAuditEventsToDisk(emptyList())
+        attachmentsDir.listFiles()?.forEach { it.delete() }
+        addAuditEvent("System Storage Reset", "Database", "All local field data cleared")
+    }
+
+    // --- JSON Converters ---
+
+    private fun responseToJsonObject(res: SurveyResponse): JSONObject {
+        return JSONObject().apply {
+            put("recordId", res.recordId)
+            put("formId", res.formId)
+            put("formTitle", res.formTitle)
+            put("formVersion", res.formVersion)
+            put("syncStatus", res.syncStatus.name)
+            put("currentSectionIndex", res.currentSectionIndex)
+            put("isCompleted", res.isCompleted)
+            put("createdAt", res.createdAt)
+            put("updatedAt", res.updatedAt)
+            put("clientVersion", res.clientVersion)
+            put("serverVersion", res.serverVersion)
+            put("createdByWorker", res.createdByWorker)
+            if (res.syncErrorReason != null) put("syncErrorReason", res.syncErrorReason)
+
+            val answersObj = JSONObject()
+            res.answers.forEach { (k, v) -> answersObj.put(k, v) }
+            put("answers", answersObj)
+
+            val attachArray = JSONArray()
+            res.attachments.forEach { attachArray.put(it) }
+            put("attachments", attachArray)
+        }
+    }
+
+    private fun jsonObjectToResponse(obj: JSONObject): SurveyResponse {
+        val answersMap = mutableMapOf<String, String>()
+        val answersObj = obj.optJSONObject("answers")
+        answersObj?.keys()?.forEach { k -> answersMap[k] = answersObj.getString(k) }
+
+        val attachList = mutableListOf<String>()
+        val attachArray = obj.optJSONArray("attachments")
+        if (attachArray != null) {
+            for (i in 0 until attachArray.length()) {
+                attachList.add(attachArray.getString(i))
+            }
+        }
+
+        return SurveyResponse(
+            recordId = obj.getString("recordId"),
+            formId = obj.getString("formId"),
+            formTitle = obj.optString("formTitle", "Survey"),
+            formVersion = obj.optInt("formVersion", 1),
+            answers = answersMap,
+            attachments = attachList,
+            syncStatus = try { SyncStatus.valueOf(obj.getString("syncStatus")) } catch (e: Exception) { SyncStatus.DRAFT },
+            currentSectionIndex = obj.optInt("currentSectionIndex", 0),
+            isCompleted = obj.optBoolean("isCompleted", false),
+            createdAt = obj.optLong("createdAt", System.currentTimeMillis()),
+            updatedAt = obj.optLong("updatedAt", System.currentTimeMillis()),
+            clientVersion = obj.optInt("clientVersion", 1),
+            serverVersion = obj.optInt("serverVersion", 0),
+            syncErrorReason = if (obj.has("syncErrorReason")) obj.getString("syncErrorReason") else null,
+            createdByWorker = obj.optString("createdByWorker", "Field worker")
+        )
+    }
+}

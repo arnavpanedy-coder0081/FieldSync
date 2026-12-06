@@ -1,1 +1,515 @@
-YªçŠx-®éÜj×¢ëiºÚ+Š§j[h‘éÜ¢éíómüN‹Z–‹­¦ëeŠw¬ÕÁ…­…”½´¹•á…µÁ±”¹™¥•±‘Íå¹Œ¹Õ¤¹ÍÉ••¹Ì4(4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹™½Õ¹‘…Ñ¥½¸¹‰…­É½Õ¹4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹™½Õ¹‘…Ñ¥½¸¹‰½É‘•È4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹™½Õ¹‘…Ñ¥½¸¹±¥­…‰±”4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹™½Õ¹‘…Ñ¥½¸¹±…å½ÕÐ¹ÉÉ…¹•µ•¹Ð4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹™½Õ¹‘…Ñ¥½¸¹±…å½ÕÐ¹	½à4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹™½Õ¹‘…Ñ¥½¸¹±…å½ÕÐ¹½±Õµ¸4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹™½Õ¹‘…Ñ¥½¸¹±…å½ÕÐ¹I½Ü4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹™½Õ¹‘…Ñ¥½¸¹±…å½ÕÐ¹MÁ…•È4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹™½Õ¹‘…Ñ¥½¸¹±…å½ÕÐ¹™¥±±5…áM¥é”4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹™½Õ¹‘…Ñ¥½¸¹±…å½ÕÐ¹™¥±±5…á]¥‘Ñ 4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹™½Õ¹‘…Ñ¥½¸¹±…å½ÕÐ¹¡•¥¡Ð4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹™½Õ¹‘…Ñ¥½¸¹±…å½ÕÐ¹Á…‘‘¥¹œ4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹™½Õ¹‘…Ñ¥½¸¹±…å½ÕÐ¹Í¥é”4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹™½Õ¹‘…Ñ¥½¸¹±…å½ÕÐ¹Ý¥‘Ñ 4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹™½Õ¹‘…Ñ¥½¸¹É•µ•µ‰•ÉMÉ½±±MÑ…Ñ”4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹™½Õ¹‘…Ñ¥½¸¹Í¡…Á”¹¥É±•M¡…Á”4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹™½Õ¹‘…Ñ¥½¸¹Í¡…Á”¹I½Õ¹‘•‘½É¹•ÉM¡…Á”4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹™½Õ¹‘…Ñ¥½¸¹Ù•ÉÑ¥…±MÉ½±°4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹µ…Ñ•É¥…°¹¥½¹Ì¹%½¹Ì4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹µ…Ñ•É¥…°¹¥½¹Ì¹…ÕÑ½µ¥ÉÉ½É•¹™¥±±•¹ÉÉ½Ý	…¬4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹µ…Ñ•É¥…°¹¥½¹Ì¹…ÕÑ½µ¥ÉÉ½É•¹™¥±±•¹ÉÉ½Ý½ÉÝ…É4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹µ…Ñ•É¥…°¹¥½¹Ì¹™¥±±•¹‘4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹µ…Ñ•É¥…°¹¥½¹Ì¹™¥±±•¹…µ•É…±Ð4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹µ…Ñ•É¥…°¹¥½¹Ì¹™¥±±•¹¡•¬4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹µ…Ñ•É¥…°¹¥½¹Ì¹™¥±±•¹É…Ü4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹µ…Ñ•É¥…°¹¥½¹Ì¹™¥±±•¹5¥Œ4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹µ…Ñ•É¥…°¹¥½¹Ì¹™¥±±•¹I•µ½Ù”4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹µ…Ñ•É¥…°¹¥½¹Ì¹™¥±±•¹M…Ù”4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹µ…Ñ•É¥…°¹¥½¹Ì¹™¥±±•¹MÑ…È4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹µ…Ñ•É¥…°¹¥½¹Ì¹™¥±±•¹MÑ…É=ÕÑ±¥¹”4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹µ…Ñ•É¥…°Ì¹…É4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹µ…Ñ•É¥…°Ì¹…É‘•™…Õ±ÑÌ4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹µ…Ñ•É¥…°Ì¹%½¸4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹µ…Ñ•É¥…°Ì¹%½¹	ÕÑÑ½¸4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹µ…Ñ•É¥…°Ì¹1¥¹•…ÉAÉ½É•ÍÍ%¹‘¥…Ñ½È4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹µ…Ñ•É¥…°Ì¹5…Ñ•É¥…±Q¡•µ”4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹µ…Ñ•É¥…°Ì¹=ÕÑ±¥¹•‘	ÕÑÑ½¸4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹µ…Ñ•É¥…°Ì¹=ÕÑ±¥¹•‘Q•áÑ¥•±4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹µ…Ñ•É¥…°Ì¹MÕÉ™…”4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹µ…Ñ•É¥…°Ì¹Q•áÐ4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹ÉÕ¹Ñ¥µ”¹½µÁ½Í…‰±”4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹ÉÕ¹Ñ¥µ”¹•ÑY…±Õ”4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹ÉÕ¹Ñ¥µ”¹µÕÑ…‰±•MÑ…Ñ•=˜4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹ÉÕ¹Ñ¥µ”¹É•µ•µ‰•È4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹ÉÕ¹Ñ¥µ”¹Í•ÑY…±Õ”4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹Õ¤¹±¥¹µ•¹Ð4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹Õ¤¹5½‘¥™¥•È4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹Õ¤¹‘É…Ü¹±¥À4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹Õ¤¹É…Á¡¥Ì¹½±½È4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹Õ¤¹Ñ•áÐ¹™½¹Ð¹½¹Ñ]•¥¡Ð4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹Õ¤¹Õ¹¥Ð¹‘À4)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹Õ¤¹Õ¹¥Ð¹ÍÀ4)¥µÁ½ÉÐ½´¹•á…µÁ±”¹™¥•±‘Íå¹Œ¹‘…Ñ„¹µ½‘•±Ì¹¥•±‘QåÁ”4)¥µÁ½ÉÐ½´¹•á…µÁ±”¹™¥•±‘Íå¹Œ¹‘…Ñ„¹µ½‘•±Ì¹½Éµ¥•±4)¥µÁ½ÉÐ½´¹•á…µÁ±”¹™¥•±‘Íå¹Œ¹‘…Ñ„¹µ½‘•±Ì¹MÕÉÙ•å½É´4)¥µÁ½ÉÐ½´¹•á…µÁ±”¹™¥•±‘Íå¹Œ¹‘…Ñ„¹µ½‘•±Ì¹MÕÉÙ•åI•ÍÁ½¹Í”4)¥µÁ½ÉÐ½´¹•á…µÁ±”¹™¥•±‘Íå¹Œ¹‘…Ñ„¹µ½‘•±Ì¹MÕÉÙ•åY…±¥‘…Ñ½È4)¥µÁ½ÉÐ½´¹•á…µÁ±”¹™¥•±‘Íå¹Œ¹Õ¤¹½µÁ½¹•¹ÑÌ¹•ÍÍ¥‰±•	¥	ÕÑÑ½¸4)¥µÁ½ÉÐ½´¹•á…µÁ±”¹™¥•±‘Íå¹Œ¹Õ¤¹½µÁ½¹•¹ÑÌ¹MÁ•…­•ÉAÉ½µÁÑ	ÕÑÑ½¸4(4)½µÁ½Í…‰±”4)™Õ¸MÕÉÙ•å½ÉµMÉ••¸ 4(€€€™½É´èMÕÉÙ•å½É´°4(€€€É•ÍÁ½¹Í”èMÕÉÙ•åI•ÍÁ½¹Í”°4(€€€ÕÉÉ•¹ÑM•Ñ¥½¹%¹‘•àè%¹Ð°4(€€€¥Í1…É•Q•áÐè	½½±•…¸°4(€€€½¹UÁ‘…Ñ•¹ÍÝ•Èè€¡™¥•±‘%èMÑÉ¥¹œ°Ù…±Õ”èMÑÉ¥¹œ¤€´øU¹¥Ð°4(€€€½¹9•áÑM•Ñ¥½¸è€ ¤€´ø	½½±•…¸°4(€€€½¹AÉ•ÙM•Ñ¥½¸è€ ¤€´ø	½½±•…¸°4(€€€½¹M…Ù•É…™Ðè€ ¤€´øU¹¥Ð°4(€€€½¹MÕ‰µ¥ÑMÕÉÙ•äè€ ¤€´øMÑÉ¥¹œü°4(€€€½¹MÁ•…­Q•áÐè€¡MÑÉ¥¹œ¤€´øU¹¥Ð4(¤ì4(€€€Ù…ÈÙ…±¥‘…Ñ¥½¹5•ÍÍ…”‰äÉ•µ•µ‰•È¡É•ÍÁ½¹Í”¹É•½É‘%¤ìµÕÑ…‰±•MÑ…Ñ•=˜ñMÑÉ¥¹œüø¡¹Õ±°¤ô4(€€€Ù…°ÕÉÉ•¹ÑM•Ñ¥½¸€ô™½É´¹Í•Ñ¥½¹Ì¹•Ñ=É9Õ±°¡ÕÉÉ•¹ÑM•Ñ¥½¹%¹‘•à¤€üè™½É´¹Í•Ñ¥½¹Ì¹™¥ÉÍÐ ¤4(€€€Ù…°Ñ½Ñ…±M•Ñ¥½¹Ì€ô™½É´¹Í•Ñ¥½¹Ì¹Í¥é”4(€€€Ù…°ÁÉ½É•ÍÌ€ô€¡ÕÉÉ•¹ÑM•Ñ¥½¹%¹‘•à€¬€Ä¤¹Ñ½±½…Ð ¤€¼Ñ½Ñ…±M•Ñ¥½¹Ì4(4(€€€½±Õµ¸ 4(€€€€€€€µ½‘¥™¥•È€ô5½‘¥™¥•È4(€€€€€€€€€€€€¹™¥±±5…áM¥é” ¤4(€€€€€€€€€€€€¹‰…­É½Õ¹¡5…Ñ•É¥…±Q¡•µ”¹½±½ÉM¡•µ”¹‰…­É½Õ¹¤4(€€€€¤ì4(€€€€€€€€¼¼Q½À]¥é…É	…È4(€€€€€€€MÕÉ™…” 4(€€€€€€€€€€€½±½È€ô5…Ñ•É¥…±Q¡•µ”¹½±½ÉM¡•µ”¹ÍÕÉ™…•Y…É¥…¹Ð°4(€€€€€€€€€€€Ñ½¹…±±•Ù…Ñ¥½¸€ô€Ì¹‘À4(€€€€€€€€¤ì4(€€€€€€€€€€€½±Õµ¸¡µ½‘¥™¥•È€ô5½‘¥™¥•È¹™¥±±5…á]¥‘Ñ  ¤¹Á…‘‘¥¹œ ÄÈ¹‘À¤¤ì4(€€€€€€€€€€€€€€€I½Ü 4(€€€€€€€€€€€€€€€€€€€µ½‘¥™¥•È€ô5½‘¥™¥•È¹™¥±±5…á]¥‘Ñ  ¤°4(€€€€€€€€€€€€€€€€€€€Ù•ÉÑ¥…±±¥¹µ•¹Ð€ô±¥¹µ•¹Ð¹•¹Ñ•ÉY•ÉÑ¥…±±ä°4(€€€€€€€€€€€€€€€€€€€¡½É¥é½¹Ñ…±ÉÉ…¹•µ•¹Ð€ôÉÉ…¹•µ•¹Ð¹MÁ…•	•ÑÝ••¸4(€€€€€€€€€€€€€€€€¤ì4(€€€€€€€€€€€€€€€€€€€I½Ü¡Ù•ÉÑ¥…±±¥¹µ•¹Ð€ô±¥¹µ•¹Ð¹•¹Ñ•ÉY•ÉÑ¥…±±ä¤ì4(€€€€€€€€€€€€€€€€€€€€€€€%½¹	ÕÑÑ½¸¡½¹±¥¬€ô½¹M…Ù•É…™Ð¤ì4(€€€€€€€€€€€€€€€€€€€€€€€€€€€%½¸ 4(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€¥µ…•Y•Ñ½È€ô%½¹Ì¹ÕÑ½5¥ÉÉ½É•¹¥±±•¹ÉÉ½Ý	…¬°4(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€½¹Ñ•¹Ñ•ÍÉ¥ÁÑ¥½¸€ô€‰	…¬€˜M…Ù”ˆ°4(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€Ñ¥¹Ð€ô5…Ñ•É¥…±Q¡•µ”¹½±½ÉM¡•µ”¹½¹MÕÉ™…•Y…É¥…¹Ð4(€€€€€€€€€€€€€€€€€€€€€€€€€€€€¤4(€€€€€€€€€€€€€€€€€€€€€€€ô4(€€€€€€€€€€€€€€€€€€€€€€€MÁ…•È¡µ½‘¥™¥•È€ô5½‘¥™¥•È¹Ý¥‘Ñ  Ð¹‘À¤¤4(€€€€€€€€€€€€€€€€€€€€€€€Q•áÐ 4(€€€€€€€€€€€€€€€€€€€€€€€€€€€Ñ•áÐ€ô™½É´¹Ñ¥Ñ±”°4(€€€€€€€€€€€€€€€€€€€€€€€€€€€ÍÑå±”€ô5…Ñ•É¥…±Q¡•µ”¹ÑåÁ½É…Á¡ä¹Ñ¥Ñ±•5•‘¥Õ´°4(€€€€€€€€€€€€€€€€€€€€€€€€€€€™½¹Ñ]•¥¡Ð€ô½¹Ñ]•¥¡Ð¹	½±°4(€€€€€€€€€€€€€€€€€€€€€€€€€€€½±½È€ô5…Ñ•É¥…±Q¡•µ”¹½±½ÉM¡•µ”¹½¹MÕÉ™…•Y…É¥…¹Ð4(€€€€€€€€€€€€€€€€€€€€€€€€¤4(€€€€€€€€€€€€€€€€€€€ô4(4(€€€€€€€€€€€€€€€€€€€=ÕÑ±¥¹•‘	ÕÑÑ½¸ 4(€€€€€€€€€€€€€€€€€€€€€€€½¹±¥¬€ô½¹M…Ù•É…™Ð°4(€€€€€€€€€€€€€€€€€€€€€€€Í¡…Á”€ôI½Õ¹‘•‘½É¹•ÉM¡…Á” ÄÈ¹‘À¤4(€€€€€€€€€€€€€€€€€€€€¤ì4(€€€€€€€€€€€€€€€€€€€€€€€%½¸¡¥µ…•Y•Ñ½È€ô%½¹Ì¹•™…Õ±Ð¹M…Ù”°½¹Ñ•¹Ñ•ÍÉ¥ÁÑ¥½¸€ô¹Õ±°°µ½‘¥™¥•È€ô5½‘¥™¥•È¹Í¥é” Äà¹‘À¤¤4(€€€€€€€€€€€€€€€€€€€€€€€MÁ…•È¡µ½‘¥™¥•È€ô5½‘¥™¥•È¹Ý¥‘Ñ  Ø¹‘À¤¤4(€€€€€€€€€€€€€€€€€€€€€€€Q•áÐ ‰M…Ù”É…™Ðˆ°™½¹Ñ]•¥¡Ð€ô½¹Ñ]•¥¡Ð¹	½±¤4(€€€€€€€€€€€€€€€€€€€ô4(€€€€€€€€€€€€€€€ô4(4(€€€€€€€€€€€€€€€MÁ…•È¡µ½‘¥™¥•È€ô5½‘¥™¥•È¹¡•¥¡Ð à¹‘À¤¤4(4(€€€€€€€€€€€€€€€€¼¼AÉ½É•ÍÌ	…È4(€€€€€€€€€€€€€€€I½Ü 4(€€€€€€€€€€€€€€€€€€€µ½‘¥™¥•È€ô5½‘¥™¥•È¹™¥±±5…á]¥‘Ñ  ¤°4(€€€€€€€€€€€€€€€€€€€Ù•ÉÑ¥…±±¥¹µ•¹Ð€ô±¥¹µ•¹Ð¹•¹Ñ•ÉY•ÉÑ¥…±±ä4(€€€€€€€€€€€€€€€€¤ì4(€€€€€€€€€€€€€€€€€€€1¥¹•…ÉAÉ½É•ÍÍ%¹‘¥…Ñ½È 4(€€€€€€€€€€€€€€€€€€€€€€€ÁÉ½É•ÍÌ€ôìÁÉ½É•ÍÌô°4(€€€€€€€€€€€€€€€€€€€€€€€µ½‘¥™¥•È€ô5½‘¥™¥•È4(€€€€€€€€€€€€€€€€€€€€€€€€€€€€¹Ý•¥¡Ð Å˜¤4(€€€€€€€€€€€€€€€€€€€€€€€€€€€€¹¡•¥¡Ð ÄÀ¹‘À¤4(€€€€€€€€€€€€€€€€€€€€€€€€€€€€¹±¥À¡I½Õ¹‘•‘½É¹•ÉM¡…Á” Ô¹‘À¤¤°4(€€€€€€€€€€€€€€€€€€€€€€€½±½È€ô5…Ñ•É¥…±Q¡•µ”¹½±½ÉM¡•µ”¹ÁÉ¥µ…Éä°4(€€€€€€€€€€€€€€€€€€€€€€€ÑÉ…­½±½È€ô5…Ñ•É¥…±Q¡•µ”¹½±½ÉM¡•µ”¹ÁÉ¥µ…Éä¹½Áä¡…±Á¡„€ô€À¸É˜¤4(€€€€€€€€€€€€€€€€€€€€¤4(€€€€€€€€€€€€€€€€€€€MÁ…•È¡µ½‘¥™¥•È€ô5½‘¥™¥•È¹Ý¥‘Ñ  ÄÈ¹‘À¤¤4(€€€€€€€€€€€€€€€€€€€Q•áÐ 4(€€€€€€€€€€€€€€€€€€€€€€€Ñ•áÐ€ô€‰M•Ñ¥½¸€‘íÕÉÉ•¹ÑM•Ñ¥½¹%¹‘•à€¬€Åô½˜€‘Ñ½Ñ…±M•Ñ¥½¹Ìˆ°4(€€€€€€€€€€€€€€€€€€€€€€€ÍÑå±”€ô5…Ñ•É¥…±Q¡•µ”¹ÑåÁ½É…Á¡ä¹±…‰•±1…É”°4(€€€€€€€€€€€€€€€€€€€€€€€™½¹Ñ]•¥¡Ð€ô½¹Ñ]•¥¡Ð¹	½±°4(€€€€€€€€€€€€€€€€€€€€€€€½±½È€ô5…Ñ•É¥…±Q¡•µ”¹½±½ÉM¡•µ”¹ÁÉ¥µ…Éä4(€€€€€€€€€€€€€€€€€€€€¤4(€€€€€€€€€€€€€€€ô4(€€€€€€€€€€€ô4(€€€€€€€ô4(4(€€€€€€€€¼¼M•Ñ¥½¸½¹Ñ•¹Ð4(€€€€€€€½±Õµ¸ 4(€€€€€€€€€€€µ½‘¥™¥•È€ô5½‘¥™¥•È4(€€€€€€€€€€€€€€€€¹Ý•¥¡Ð Å˜¤4(€€€€€€€€€€€€€€€€¹™¥±±5…á]¥‘Ñ  ¤4(€€€€€€€€€€€€€€€€¹Á…‘‘¥¹œ ÄØ¹‘À¤4(€€€€€€€€€€€€€€€€¹Ù•ÉÑ¥…±MÉ½±°¡É•µ•µ‰•ÉMÉ½±±MÑ…Ñ” ¤¤4(€€€€€€€€¤ì4(€€€€€€€€€€€Ù…±¥‘…Ñ¥½¹5•ÍÍ…”ü¹±•Ðìµ•ÍÍ…”€´ø4(€€€€€€€€€€€€€€€Q•áÐ 4(€€€€€€€€€€€€€€€€€€€Ñ•áÐ€ôµ•ÍÍ…”°4(€€€€€€€€€€€€€€€€€€€½±½È€ô5…Ñ•É¥…±Q¡•µ”¹½±½ÉM¡•µ”¹•ÉÉ½È°4(€€€€€€€€€€€€€€€€€€€ÍÑå±”€ô5…Ñ•É¥…±Q¡•µ”¹ÑåÁ½É…Á¡ä¹‰½‘å5•‘¥Õ´°4(€€€€€€€€€€€€€€€€€€€™½¹Ñ]•¥¡Ð€ô½¹Ñ]•¥¡Ð¹M•µ¥	½±°4(€€€€€€€€€€€€€€€€€€€µ½‘¥™¥•È€ô5½‘¥™¥•È¹Á…‘‘¥¹œ¡‰½ÑÑ½´€ô€ÄÈ¹‘À¤4(€€€€€€€€€€€€€€€€¤4(€€€€€€€€€€€ô4(€€€€€€€€€€€I½Ü 4(€€€€€€€€€€€€€€€µ½‘¥™¥•È€ô5½“}·òÚ$z{-®éÜj×76W"†ÖöF–f–W"ÒÖöF–f–W"çv–GF‚ƒ"æG’Ð¢FW‡B€Ð¢FW‡BÒ÷F–öâÀÐ¢föçE6—¦RÒ–b†—4Æ&vUFW‡B’‚ç7VÇ6Rbç7ÀÐ¢föçEvV–v‡BÒ–b†—56VÆV7FVB’föçEvV–v‡Bä&öÆBVÇ6RföçEvV–v‡Bäæ÷&ÖÂÀÐ¢6öÆ÷"Ò–b†—56VÆV7FVB’ÖFW&–ÅF†VÖRæ6öÆ÷%66†VÖRæöå&–Ö'”6öçF–æW"VÇ6R6öÆ÷"ä&Æ6°Ð¢Ð¢ÐÐ¢ÐÐ¢ÐÐ¢ÐÐ¢ÐÐ Ð¢f–VÆEG—RäÕTÅD•ô4„ô”4RÓâ°Ð¢fÂ6VÆV7FVD÷F–öç2Ò7W'&VçEfÇVRç7Æ—B‚'Â"’æf–ÇFW"²—Bæ—4æ÷DV×G’‚’ÒçFõ6WB‚Ð¢6öÇVÖâ‡fW'F–6Ä'&ævVÖVçBÒ'&ævVÖVçBç76VD'’ƒ‚æG’’°Ð¢f–VÆBæ÷F–öç2æf÷$V6‚²÷F–öâÓàÐ¢fÂ—46†V6¶VBÒ6VÆV7FVD÷F–öç2æ6öçF–ç2†÷F–öâÐ¢7W&f6R€Ð¢ÖöF–f–W"ÒÖöF–f–W Ð¢æf–ÆÄÖ…v–GF‚‚Ð¢æ6Æ—…&÷VæFVD6÷&æW%6†RƒBæG’Ð¢æ6Æ–6¶&ÆR°Ð¢fÂæWu6WBÒ6VÆV7FVD÷F–öç2çFô×WF&ÆU6WB‚Ð¢–b†—46†V6¶VB’æWu6WBç&VÖ÷fR†÷F–öâ’VÇ6RæWu6WBæFB†÷F–öâÐ¢öåfÇVT6†ævR†æWu6WBæ¦ö–åFõ7G&–ær‚'Â"’Ð¢ÐÐ¢æ&÷&FW"€Ð¢v–GF‚Ò–b†—46†V6¶VB’2æGVÇ6RæGÀÐ¢6öÆ÷"Ò–b†—46†V6¶VB’ÖFW&–ÅF†VÖRæ6öÆ÷%66†VÖRç&–Ö'’VÇ6R6öÆ÷"äÆ–v‡Dw&’ÀÐ¢6†RÒ&÷VæFVD6÷&æW%6†RƒBæGÐ¢’ÀÐ¢6öÆ÷"Ò–b†—46†V6¶VB’ÖFW&–ÅF†VÖRæ6öÆ÷%66†VÖRç&–Ö'”6öçF–æW"VÇ6R6öÆ÷"åv†—FPÐ¢’°Ð¢&÷r€Ð¢ÖöF–f–W"ÒÖöF–f–W"çFF–ærƒbæG’ÀÐ¢fW'F–6ÄÆ–væÖVçBÒÆ–væÖVçBä6VçFW%fW'F–6ÆÇÐ¢’°Ð¢–6öâ€Ð¢–ÖvUfV7F÷"Ò–b†—46†V6¶VB’–6öç2äFVfVÇBä6†V6²VÇ6R–6öç2äFVfVÇBå7F$÷WFÆ–æRÀÐ¢6öçFVçDFW67&—F–öâÒçVÆÂÀÐ¢F–çBÒ–b†—46†V6¶VB’ÖFW&–ÅF†VÖRæ6öÆ÷%66†VÖRç&–Ö'’VÇ6R6öÆ÷"äw&Ð¢Ð¢76W"†ÖöF–f–W"ÒÖöF–f–W"çv–GF‚ƒ"æG’Ð¢FW‡B€Ð¢FW‡BÒ÷F–öâÀÐ¢föçE6—¦RÒ–b†—4Æ&vUFW‡B’‚ç7VÇ6Rbç7ÀÐ¢föçEvV–v‡BÒ–b†—46†V6¶VB’föçEvV–v‡Bä&öÆBVÇ6RföçEvV–v‡Bäæ÷&ÖÂÀÐ¢6öÆ÷"Ò–b†—46†V6¶VB’ÖFW&–ÅF†VÖRæ6öÆ÷%66†VÖRæöå&–Ö'”6öçF–æW"VÇ6R6öÆ÷"ä&Æ6°Ð¢Ð¢ÐÐ¢ÐÐ¢ÐÐ¢ÐÐ¢ÐÐ Ð¢f–VÆEG—Rå$D”äuõ5D%2Óâ°Ð¢fÂ&F–ærÒ7W'&VçEfÇVRçFô–çD÷$çVÆÂ‚’ó¢ Ð¢&÷r€Ð¢†÷&—¦öçFÄ'&ævVÖVçBÒ'&ævVÖVçBä6VçFW"ÀÐ¢ÖöF–f–W"ÒÖöF–f–W"æf–ÆÄÖ…v–GF‚‚’çFF–ær‡fW'F–6ÂÒ‚æGÐ¢’°Ð¢f÷"†’–ââãR’°Ð¢–6öä'WGFöâ€Ð¢öä6Æ–6²Ò²öåfÇVT6†ævR†’çFõ7G&–ær‚’’ÒÀÐ¢ÖöF–f–W"ÒÖöF–f–W"ç6—¦RƒC‚æGÐ¢’°Ð¢–6öâ€Ð¢–ÖvUfV7F÷"Ò–b†’ÃÒ&F–ær’–6öç2äFVfVÇBå7F"VÇ6R–6öç2äFVfVÇBå7F$÷WFÆ–æRÀÐ¢6öçFVçDFW67&—F–öâÒ%7F"F’"ÀÐ¢F–çBÒ–b†’ÃÒ&F–ær’6öÆ÷"ƒ„dddd#3’VÇ6R6öÆ÷"äw&’ÀÐ¢ÖöF–f–W"ÒÖöF–f–W"ç6—¦Rƒ3bæGÐ¢Ð¢ÐÐ¢ÐÐ¢ÐÐ¢ÐÐ Ð¢f–VÆEG—Rå„õDõô4EU$RÓâ°Ð¢6öÇVÖâ°Ð¢66W76–&ÆT&–t'WGFöâ€Ð¢FW‡BÒ%†÷Fò6GW&R—2æ÷Bf–Æ&ÆR–âF†—2'V–ÆB"ÀÐ¢öä6Æ–6²Ò·ÒÀÐ¢–6öâÒ–6öç2äFVfVÇBä6ÖW&ÇBÀÐ¢6öçF–æW$6öÆ÷"ÒÖFW&–ÅF†VÖRæ6öÆ÷%66†VÖRç6V6öæF'’ÀÐ¢—4Æ&vUFW‡BÒ—4Æ&vUFW‡BÀÐ¢Væ&ÆVBÒfÇ6PÐ¢Ð Ð¢ÐÐ¢ÐÐ Ð¢f–VÆEG—Rådô”4UôäõDRÓâ°Ð¢6öÇVÖâ°Ð¢66W76–&ÆT&–t'WGFöâ€Ð¢FW‡BÒ%fö–6R&V6÷&F–ær—2æ÷Bf–Æ&ÆR–âF†—2'V–ÆB"ÀÐ¢öä6Æ–6²Ò·ÒÀÐ¢–6öâÒ–6öç2äFVfVÇBäÖ–2ÀÐ¢6öçF–æW$6öÆ÷"ÒÖFW&–ÅF†VÖRæ6öÆ÷%66†VÖRçFW'F–'’ÀÐ¢—4Æ&vUFW‡BÒ—4Æ&vUFW‡BÀÐ¢Væ&ÆVBÒfÇ6PÐ¢Ð¢ÐÐ¢ÐÐ Ð¢f–VÆEG—Rå4”täEU$RÓâ°Ð¢fÂ†56–væGW&RÒ7W'&VçEfÇVRÓÒ%4”täTB Ð¢6öÇVÖâ††÷&—¦öçFÄÆ–væÖVçBÒÆ–væÖVçBä6VçFW$†÷&—¦öçFÆÇ’’°Ð¢&÷‚€Ð¢ÖöF–f–W"ÒÖöF–f–W Ð¢æf–ÆÄÖ…v–GF‚‚Ð¢æ†V–v‡BƒæGÐ¢æ6Æ—…&÷VæFVD6÷&æW%6†RƒBæG’Ð¢æ&6¶w&÷VæB„6öÆ÷"åv†—FRÐ¢æ&÷&FW"ƒ"æGÂ–b††56–væGW&R’6öÆ÷"ƒ„dc$StC3"’VÇ6R6öÆ÷"äw&’Â&÷VæFVD6÷&æW%6†RƒBæG’Ð¢æ6Æ–6¶&ÆR²öåfÇVT6†ævR‚%4”täTB"’ÒÀÐ¢6öçFVçDÆ–væÖVçBÒÆ–væÖVçBä6VçFW Ð¢’°Ð¢–b††56–væGW&R’°Ð¢FW‡B‚.)ÈÞûˆò6–væVBF–v—FÆÇ’)É2"ÂföçE6—¦RÒ#ç7ÂföçEvV–v‡BÒföçEvV–v‡Bä&öÆBÂ6öÆ÷"Ò6öÆ÷"ƒ„dc$StC3"’Ð¢ÒVÇ6R°Ð¢&÷r‡fW'F–6ÄÆ–væÖVçBÒÆ–væÖVçBä6VçFW%fW'F–6ÆÇ’’°Ð¢–6öâ†–ÖvUfV7F÷"Ò–6öç2äFVfVÇBäG&rÂ6öçFVçDFW67&—F–öâÒçVÆÂÂF–çBÒ6öÆ÷"äw&’Ð¢76W"†ÖöF–f–W"ÒÖöF–f–W"çv–GF‚ƒ‚æG’Ð¢FW‡B‚%F†W&RFò6–vâv—F‚f–ævW""ÂföçE6—¦RÒbç7Â6öÆ÷"Ò6öÆ÷"äw&’Ð¢ÐÐ¢ÐÐ¢ÐÐ¢ÐÐ¢ÐÐ Ð¢VÇ6RÓâ°Ð¢÷WFÆ–æVEFW‡Df–VÆB€Ð¢fÇVRÒ7W'&VçEfÇVRÀÐ¢öåfÇVT6†ævRÒöåfÇVT6†ævRÀÐ¢ÖöF–f–W"ÒÖöF–f–W"æf–ÆÄÖ…v–GF‚‚Ð¢Ð¢ÐÐ¢ÐÐ¢ÐÐ¢ÐÐ§ÐÐ 
+package com.example.fieldsync.ui.screens
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.automirrored.filled.ArrowForward
+import androidx.compose.material.icons.filled.Add
+import androidx.compose.material.icons.filled.CameraAlt
+import androidx.compose.material.icons.filled.Check
+import androidx.compose.material.icons.filled.Draw
+import androidx.compose.material.icons.filled.Mic
+import androidx.compose.material.icons.filled.Remove
+import androidx.compose.material.icons.filled.Save
+import androidx.compose.material.icons.filled.Star
+import androidx.compose.material.icons.filled.StarOutline
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.LinearProgressIndicator
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.example.fieldsync.data.models.FieldType
+import com.example.fieldsync.data.models.FormField
+import com.example.fieldsync.data.models.SurveyForm
+import com.example.fieldsync.data.models.SurveyResponse
+import com.example.fieldsync.data.models.SurveyValidator
+import com.example.fieldsync.ui.components.AccessibleBigButton
+import com.example.fieldsync.ui.components.SpeakerPromptButton
+
+@Composable
+fun SurveyFormScreen(
+    form: SurveyForm,
+    response: SurveyResponse,
+    currentSectionIndex: Int,
+    isLargeText: Boolean,
+    onUpdateAnswer: (fieldId: String, value: String) -> Unit,
+    onNextSection: () -> Boolean,
+    onPrevSection: () -> Boolean,
+    onSaveDraft: () -> Unit,
+    onSubmitSurvey: () -> String?,
+    onSpeakText: (String) -> Unit
+) {
+    var validationMessage by remember(response.recordId) { mutableStateOf<String?>(null) }
+    val currentSection = form.sections.getOrNull(currentSectionIndex) ?: form.sections.first()
+    val totalSections = form.sections.size
+    val progress = (currentSectionIndex + 1).toFloat() / totalSections
+
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .background(MaterialTheme.colorScheme.background)
+    ) {
+        // Top Wizard Bar
+        Surface(
+            color = MaterialTheme.colorScheme.surfaceVariant,
+            tonalElevation = 3.dp
+        ) {
+            Column(modifier = Modifier.fillMaxWidth().padding(12.dp)) {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.SpaceBetween
+                ) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        IconButton(onClick = onSaveDraft) {
+                            Icon(
+                                imageVector = Icons.AutoMirrored.Filled.ArrowBack,
+                                contentDescription = "Back & Save",
+                                tint = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                        }
+                        Spacer(modifier = Modifier.width(4.dp))
+                        Text(
+                            text = form.title,
+                            style = MaterialTheme.typography.titleMedium,
+                            fontWeight = FontWeight.Bold,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+
+                    OutlinedButton(
+                        onClick = onSaveDraft,
+                        shape = RoundedCornerShape(12.dp)
+                    ) {
+                        Icon(imageVector = Icons.Default.Save, contentDescription = null, modifier = Modifier.size(18.dp))
+                        Spacer(modifier = Modifier.width(6.dp))
+                        Text("Save Draft", fontWeight = FontWeight.Bold)
+                    }
+                }
+
+                Spacer(modifier = Modifier.height(8.dp))
+
+                // Progress Bar
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    LinearProgressIndicator(
+                        progress = { progress },
+                        modifier = Modifier
+                            .weight(1f)
+                            .height(10.dp)
+                            .clip(RoundedCornerShape(5.dp)),
+                        color = MaterialTheme.colorScheme.primary,
+                        trackColor = MaterialTheme.colorScheme.primary.copy(alpha = 0.2f)
+                    )
+                    Spacer(modifier = Modifier.width(12.dp))
+                    Text(
+                        text = "Section ${currentSectionIndex + 1} of $totalSections",
+                        style = MaterialTheme.typography.labelLarge,
+                        fontWeight = FontWeight.Bold,
+                        color = MaterialTheme.colorScheme.primary
+                    )
+                }
+            }
+        }
+
+        // Section Content
+        Column(
+            modifier = Modifier
+                .weight(1f)
+                .fillMaxWidth()
+                .padding(16.dp)
+                .verticalScroll(rememberScrollState())
+        ) {
+            validationMessage?.let { message ->
+                Text(
+                    text = message,
+                    color = MaterialTheme.colorScheme.error,
+                    style = MaterialTheme.typography.bodyMedium,
+                    fontWeight = FontWeight.SemiBold,
+                    modifier = Modifier.padding(bottom = 12.dp)
+                )
+            }
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.SpaceBetween
+            ) {
+                Column(modifier = Modifier.weight(1f)) {
+                    Text(
+                        text = currentSection.title,
+                        fontSize = if (isLargeText) 24.sp else 22.sp,
+                        fontWeight = FontWeight.ExtraBold,
+                        color = MaterialTheme.colorScheme.onBackground
+                    )
+                    if (currentSection.description.isNotEmpty()) {
+                        Text(
+                            text = currentSection.description,
+                            fontSize = if (isLargeText) 16.sp else 14.sp,
+                            color = MaterialTheme.colorScheme.onBackground.copy(alpha = 0.7f)
+                        )
+                    }
+                }
+
+                SpeakerPromptButton(
+                    textToSpeak = "${currentSection.title}. ${currentSection.description}",
+                    onSpeak = onSpeakText
+                )
+            }
+
+            Spacer(modifier = Modifier.height(20.dp))
+
+            // Render Form Fields
+            currentSection.fields.forEach { field ->
+                val currentValue = response.answers[field.id] ?: field.defaultValue
+                FormFieldWidget(
+                    field = field,
+                    currentValue = currentValue,
+                    isLargeText = isLargeText,
+                    onValueChange = { newVal -> onUpdateAnswer(field.id, newVal) },
+                    onSpeakText = onSpeakText
+                )
+                Spacer(modifier = Modifier.height(24.dp))
+            }
+        }
+
+        // Bottom Wizard Navigation
+        Surface(
+            color = MaterialTheme.colorScheme.surface,
+            tonalElevation = 8.dp
+        ) {
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(16.dp),
+                horizontalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                if (currentSectionIndex > 0) {
+                    OutlinedButton(
+                        onClick = { onPrevSection() },
+                        modifier = Modifier
+                            .weight(1f)
+                            .height(56.dp),
+                        shape = RoundedCornerShape(16.dp)
+                    ) {
+                        Icon(imageVector = Icons.AutoMirrored.Filled.ArrowBack, contentDescription = null)
+                        Spacer(modifier = Modifier.width(6.dp))
+                        Text("Previous", fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                    }
+                }
+
+                val isLastSection = currentSectionIndex == totalSections - 1
+
+                AccessibleBigButton(
+                    text = if (isLastSection) "âœ“ Submit Survey" else "Next Section",
+                    onClick = {
+                        if (isLastSection) {
+                            validationMessage = onSubmitSurvey()
+                        } else {
+                            val missing = SurveyValidator.missingRequiredFields(currentSection, response)
+                            if (missing.isNotEmpty()) {
+                                validationMessage = "Complete the required field: ${missing.first().label}"
+                            } else {
+                                validationMessage = null
+                                onNextSection()
+                            }
+                        }
+                    },
+                    icon = if (isLastSection) Icons.Default.Check else Icons.AutoMirrored.Filled.ArrowForward,
+                    containerColor = if (isLastSection) Color(0xFF2E7D32) else MaterialTheme.colorScheme.primary,
+                    modifier = Modifier.weight(1.5f),
+                    isLargeText = isLargeText,
+                    minHeight = 56.dp
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun FormFieldWidget(
+    field: FormField,
+    currentValue: String,
+    isLargeText: Boolean,
+    onValueChange: (String) -> Unit,
+    onSpeakText: (String) -> Unit
+) {
+    Card(
+        shape = RoundedCornerShape(20.dp),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.5f)),
+        modifier = Modifier.fillMaxWidth()
+    ) {
+        Column(modifier = Modifier.padding(16.dp)) {
+            // Label & Voice Prompt
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.SpaceBetween
+            ) {
+                Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.weight(1f)) {
+                    Text(
+                        text = field.label,
+                        fontSize = if (isLargeText) 18.sp else 16.sp,
+                        fontWeight = FontWeight.Bold,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                    if (field.isRequired) {
+                        Text(" *", color = Color.Red, fontWeight = FontWeight.Bold)
+                    }
+                }
+
+                SpeakerPromptButton(textToSpeak = field.label, onSpeak = onSpeakText)
+            }
+
+            Spacer(modifier = Modifier.height(10.dp))
+
+            when (field.type) {
+                FieldType.TEXT -> {
+                    OutlinedTextField(
+                        value = currentValue,
+                        onValueChange = onValueChange,
+                        placeholder = { Text(field.hint.ifEmpty { "Tap here to type answer..." }) },
+                        modifier = Modifier.fillMaxWidth(),
+                        shape = RoundedCornerShape(14.dp)
+                    )
+                }
+
+                FieldType.STEPPER_COUNTER -> {
+                    val count = currentValue.toIntOrNull() ?: 0
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.Center,
+                        modifier = Modifier.fillMaxWidth().padding(vertical = 8.dp)
+                    ) {
+                        IconButton(
+                            onClick = { if (count > 0) onValueChange((count - 1).toString()) },
+                            modifier = Modifier
+                                .size(56.dp)
+                                .clip(CircleShape)
+                                .background(MaterialTheme.colorScheme.primaryContainer)
+                        ) {
+                            Icon(imageVector = Icons.Default.Remove, contentDescription = "Decrease", tint = MaterialTheme.colorScheme.onPrimaryContainer)
+                        }
+
+                        Text(
+                            text = "$count",
+                            fontSize = 32.sp,
+                            fontWeight = FontWeight.ExtraBold,
+                            modifier = Modifier.padding(horizontal = 32.dp),
+                            color = MaterialTheme.colorScheme.primary
+                        )
+
+                        IconButton(
+                            onClick = { onValueChange((count + 1).toString()) },
+                            modifier = Modifier
+                                .size(56.dp)
+                                .clip(CircleShape)
+                                .background(MaterialTheme.colorScheme.primaryContainer)
+                        ) {
+                            Icon(imageVector = Icons.Default.Add, contentDescription = "Increase", tint = MaterialTheme.colorScheme.onPrimaryContainer)
+                        }
+                    }
+                }
+
+                FieldType.SINGLE_CHOICE -> {
+                    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                        field.options.forEach { option ->
+                            val isSelected = currentValue == option
+                            Surface(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .clip(RoundedCornerShape(14.dp))
+                                    .clickable { onValueChange(option) }
+                                    .border(
+                                        width = if (isSelected) 3.dp else 1.dp,
+                                        color = if (isSelected) MaterialTheme.colorScheme.primary else Color.LightGray,
+                                        shape = RoundedCornerShape(14.dp)
+                                    ),
+                                color = if (isSelected) MaterialTheme.colorScheme.primaryContainer else Color.White
+                            ) {
+                                Row(
+                                    modifier = Modifier.padding(16.dp),
+                                    verticalAlignment = Alignment.CenterVertically
+                                ) {
+                                    Icon(
+                                        imageVector = if (isSelected) Icons.Default.Check else Icons.Default.StarOutline,
+                                        contentDescription = null,
+                                        tint = if (isSelected) MaterialTheme.colorScheme.primary else Color.Gray
+                                    )
+                                    Spacer(modifier = Modifier.width(12.dp))
+                                    Text(
+                                        text = option,
+                                        fontSize = if (isLargeText) 18.sp else 16.sp,
+                                        fontWeight = if (isSelected) FontWeight.Bold else FontWeight.Normal,
+                                        color = if (isSelected) MaterialTheme.colorScheme.onPrimaryContainer else Color.Black
+                                    )
+                                }
+                            }
+                        }
+                    }
+                }
+
+                FieldType.MULTI_CHOICE -> {
+                    val selectedOptions = currentValue.split("|").filter { it.isNotEmpty() }.toSet()
+                    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                        field.options.forEach { option ->
+                            val isChecked = selectedOptions.contains(option)
+                            Surface(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .clip(RoundedCornerShape(14.dp))
+                                    .clickable {
+                                        val newSet = selectedOptions.toMutableSet()
+                                        if (isChecked) newSet.remove(option) else newSet.add(option)
+                                        onValueChange(newSet.joinToString("|"))
+                                    }
+                                    .border(
+                                        width = if (isChecked) 3.dp else 1.dp,
+                                        color = if (isChecked) MaterialTheme.colorScheme.primary else Color.LightGray,
+                                        shape = RoundedCornerShape(14.dp)
+                                    ),
+                                color = if (isChecked) MaterialTheme.colorScheme.primaryContainer else Color.White
+                            ) {
+                                Row(
+                                    modifier = Modifier.padding(16.dp),
+                                    verticalAlignment = Alignment.CenterVertically
+                                ) {
+                                    Icon(
+                                        imageVector = if (isChecked) Icons.Default.Check else Icons.Default.StarOutline,
+                                        contentDescription = null,
+                                        tint = if (isChecked) MaterialTheme.colorScheme.primary else Color.Gray
+                                    )
+                                    Spacer(modifier = Modifier.width(12.dp))
+                                    Text(
+                                        text = option,
+                                        fontSize = if (isLargeText) 18.sp else 16.sp,
+                                        fontWeight = if (isChecked) FontWeight.Bold else FontWeight.Normal,
+                                        color = if (isChecked) MaterialTheme.colorScheme.onPrimaryContainer else Color.Black
+                                    )
+                                }
+                            }
+                        }
+                    }
+                }
+
+                FieldType.RATING_STARS -> {
+                    val rating = currentValue.toIntOrNull() ?: 0
+                    Row(
+                        horizontalArrangement = Arrangement.Center,
+                        modifier = Modifier.fillMaxWidth().padding(vertical = 8.dp)
+                    ) {
+                        for (i in 1..5) {
+                            IconButton(
+                                onClick = { onValueChange(i.toString()) },
+                                modifier = Modifier.size(48.dp)
+                            ) {
+                                Icon(
+                                    imageVector = if (i <= rating) Icons.Default.Star else Icons.Default.StarOutline,
+                                    contentDescription = "Star $i",
+                                    tint = if (i <= rating) Color(0xFFFFB300) else Color.Gray,
+                                    modifier = Modifier.size(36.dp)
+                                )
+                            }
+                        }
+                    }
+                }
+
+                FieldType.PHOTO_CAPTURE -> {
+                    Column {
+                        AccessibleBigButton(
+                            text = "Photo capture is not available in this build",
+                            onClick = {},
+                            icon = Icons.Default.CameraAlt,
+                            containerColor = MaterialTheme.colorScheme.secondary,
+                            isLargeText = isLargeText,
+                            enabled = false
+                        )
+
+                    }
+                }
+
+                FieldType.VOICE_NOTE -> {
+                    Column {
+                        AccessibleBigButton(
+                            text = "Voice recording is not available in this build",
+                            onClick = {},
+                            icon = Icons.Default.Mic,
+                            containerColor = MaterialTheme.colorScheme.tertiary,
+                            isLargeText = isLargeText,
+                            enabled = false
+                        )
+                    }
+                }
+
+                FieldType.SIGNATURE -> {
+                    val hasSignature = currentValue == "SIGNED"
+                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                        Box(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .height(100.dp)
+                                .clip(RoundedCornerShape(14.dp))
+                                .background(Color.White)
+                                .border(2.dp, if (hasSignature) Color(0xFF2E7D32) else Color.Gray, RoundedCornerShape(14.dp))
+                                .clickable { onValueChange("SIGNED") },
+                            contentAlignment = Alignment.Center
+                        ) {
+                            if (hasSignature) {
+                                Text("âœï¸ Signed Digitally âœ“", fontSize = 20.sp, fontWeight = FontWeight.Bold, color = Color(0xFF2E7D32))
+                            } else {
+                                Row(verticalAlignment = Alignment.CenterVertically) {
+                                    Icon(imageVector = Icons.Default.Draw, contentDescription = null, tint = Color.Gray)
+                                    Spacer(modifier = Modifier.width(8.dp))
+                                    Text("Tap here to sign with finger", fontSize = 16.sp, color = Color.Gray)
+                                }
+                            }
+                        }
+                    }
+                }
+
+                else -> {
+                    OutlinedTextField(
+                        value = currentValue,
+                        onValueChange = onValueChange,
+                        modifier = Modifier.fillMaxWidth()
+                    )
+                }
+            }
+        }
+    }
+}
