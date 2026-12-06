@@ -2,11 +2,15 @@ name: Android checks
 
 on:
   push:
+    branches:
+      - codex/restore-fieldsync-app
   pull_request:
 
 jobs:
-  verify:
+  build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -17,8 +21,8 @@ jobs:
         with:
           packages: platform-tools
           accept-android-sdk-licenses: true
-      - name: Install Android SDK 37
-        run: sdkmanager "platforms;android-37" "build-tools;37.0.0"
+      - name: Install Android SDK 37.0
+        run: sdkmanager "platforms;android-37.0" "build-tools;37.0.0"
       - name: Build the debug APK
         run: ./gradlew assembleDebug
       - name: Upload the debug APK
@@ -28,3 +32,27 @@ jobs:
           path: app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
           retention-days: 7
+
+  release:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/codex/restore-fieldsync-app'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - name: Download the debug APK
+        uses: actions/download-artifact@v4
+        with:
+          name: fieldsync-debug-apk
+          path: release-assets
+      - name: Publish the review APK
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release create v1.0.0-debug release-assets/app-debug.apk \
+            --repo "${GITHUB_REPOSITORY}" \
+            --target "${GITHUB_SHA}" \
+            --title "FieldSync 1.0 Debug APK" \
+            --notes "Debug-signed review APK from codex/restore-fieldsync-app at commit ${GITHUB_SHA}. This is not a production-signed app." \
+            --prerelease
