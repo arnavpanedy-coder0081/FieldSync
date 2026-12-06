@@ -1,0 +1,13 @@
+*.iml
+.gradle/
+.gradle-codex/
+.idea/
+.kotlin/
+**/build/
+/local.properties
+/captures/
+/.externalNativeBuild/
+/.cxx/
+.DS_Store
+app/google-services.json
+app/release/
