@@ -1,6 +1,7 @@
 *.iml
 .gradle/
 .gradle-codex/
+.gradle-user-home/
 .idea/
 .kotlin/
 **/build/
@@ -11,3 +12,7 @@
 .DS_Store
 app/google-services.json
 app/release/
+*.apk
+*.aab
+*.jks
+*.keystore

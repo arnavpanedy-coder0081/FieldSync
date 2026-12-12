@@ -14,6 +14,7 @@ object SampleData {
             category = "Agriculture",
             description = "A short check of crop health, soil moisture and pest activity.",
             estimatedMinutes = 3,
+            isBuiltIn = true,
             sections = listOf(
                 FormSection(
                     id = "sec_plot_info",
@@ -26,6 +27,13 @@ object SampleData {
                             hint = "e.g. North Field - Sector A",
                             type = FieldType.TEXT,
                             isRequired = true
+                        ),
+                        FormField(
+                            id = "f_inspection_date",
+                            label = "Inspection Date",
+                            hint = "YYYY-MM-DD",
+                            type = FieldType.DATE_PICKER,
+                            isRequired = false
                         ),
                         FormField(
                             id = "f_crop_type",
@@ -51,7 +59,17 @@ object SampleData {
                             id = "f_plant_count",
                             label = "Sample Healthy Plants Count",
                             type = FieldType.STEPPER_COUNTER,
-                            defaultValue = "10"
+                            defaultValue = "10",
+                            minValue = 0.0,
+                            maxValue = 500.0
+                        ),
+                        FormField(
+                            id = "f_soil_moisture",
+                            label = "Soil Moisture (%)",
+                            hint = "Enter 0 to 100",
+                            type = FieldType.NUMBER,
+                            minValue = 0.0,
+                            maxValue = 100.0
                         ),
                         FormField(
                             id = "f_pest_check",
@@ -64,7 +82,7 @@ object SampleData {
                 FormSection(
                     id = "sec_evidence",
                     title = "3. Field Media & Notes",
-                    description = "Add field notes. Media capture is not available in this version.",
+                    description = "Attach field photos, voice notes, or written observations.",
                     fields = listOf(
                         FormField(
                             id = "f_photo",
@@ -93,6 +111,7 @@ object SampleData {
             category = "Safety & Logistics",
             description = "Daily safety check for tractors, trucks, and heavy machinery.",
             estimatedMinutes = 2,
+            isBuiltIn = true,
             sections = listOf(
                 FormSection(
                     id = "sec_eq_info",
@@ -118,7 +137,7 @@ object SampleData {
                 FormSection(
                     id = "sec_safety_checks",
                     title = "2. Safety Verification",
-                    description = "Check essential safety items.",
+                    description = "Check essential safety items and sign.",
                     fields = listOf(
                         FormField(
                             id = "f_fuel_level",
@@ -134,9 +153,8 @@ object SampleData {
                         ),
                         FormField(
                             id = "f_signature",
-                            label = "Operator confirmation",
-                            type = FieldType.SINGLE_CHOICE,
-                            options = listOf("I confirm the checklist is complete"),
+                            label = "Operator Signature",
+                            type = FieldType.SIGNATURE,
                             isRequired = true
                         )
                     )
@@ -149,6 +167,7 @@ object SampleData {
             category = "Municipal",
             description = "Inspect water points, solar lights, and public facility status.",
             estimatedMinutes = 4,
+            isBuiltIn = true,
             sections = listOf(
                 FormSection(
                     id = "sec_loc",

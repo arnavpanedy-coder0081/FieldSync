@@ -19,22 +19,30 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.EditNote
+import androidx.compose.material.icons.filled.PlayArrow
+import androidx.compose.material.icons.filled.Search
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.example.fieldsync.data.models.SurveyResponse
 import com.example.fieldsync.ui.components.AccessibleBigButton
+import com.example.fieldsync.ui.components.ScreenHeading
 import com.example.fieldsync.ui.components.SpeakerPromptButton
 import java.text.SimpleDateFormat
 import java.util.Date
@@ -48,7 +56,14 @@ fun DraftsScreen(
     onDeleteDraft: (recordId: String) -> Unit,
     onSpeakText: (String) -> Unit
 ) {
-    val dateFormat = SimpleDateFormat("MMM dd, yyyy • hh:mm a", Locale.getDefault())
+    val dateFormat = remember { SimpleDateFormat("MMM dd, yyyy • hh:mm a", Locale.getDefault()) }
+    var searchQuery by remember { mutableStateOf("") }
+    var pendingDeleteId by remember { mutableStateOf<String?>(null) }
+
+    val filteredDrafts = drafts.filter { draft ->
+        draft.formTitle.contains(searchQuery, ignoreCase = true) ||
+            draft.answers.values.any { it.contains(searchQuery, ignoreCase = true) }
+    }
 
     Column(
         modifier = Modifier
@@ -60,21 +75,33 @@ fun DraftsScreen(
             modifier = Modifier.fillMaxWidth(),
             verticalAlignment = Alignment.CenterVertically
         ) {
-            Text(
+            ScreenHeading(
                 text = "Saved Drafts (${drafts.size})",
-                style = if (isLargeText) MaterialTheme.typography.headlineLarge else MaterialTheme.typography.headlineMedium,
-                fontWeight = FontWeight.ExtraBold,
+                isLargeText = isLargeText,
                 modifier = Modifier.weight(1f)
             )
             SpeakerPromptButton(
-                textToSpeak = "These are your unfinished surveys saved locally on this device.",
+                textToSpeak = "These are your unfinished surveys saved safely on this device.",
                 onSpeak = onSpeakText
             )
         }
 
-        Spacer(modifier = Modifier.height(16.dp))
+        Spacer(modifier = Modifier.height(12.dp))
 
-        if (drafts.isEmpty()) {
+        if (drafts.isNotEmpty()) {
+            OutlinedTextField(
+                value = searchQuery,
+                onValueChange = { searchQuery = it },
+                modifier = Modifier.fillMaxWidth(),
+                placeholder = { Text("Search drafts...") },
+                leadingIcon = { Icon(Icons.Default.Search, contentDescription = null) },
+                shape = RoundedCornerShape(16.dp),
+                singleLine = true
+            )
+            Spacer(modifier = Modifier.height(12.dp))
+        }
+
+        if (filteredDrafts.isEmpty()) {
             Box(
                 modifier = Modifier
                     .fillMaxSize()
@@ -85,29 +112,30 @@ fun DraftsScreen(
                     Icon(
                         imageVector = Icons.Default.EditNote,
                         contentDescription = null,
-                        tint = Color.Gray,
+                        tint = MaterialTheme.colorScheme.onBackground.copy(alpha = 0.45f),
                         modifier = Modifier.size(64.dp)
                     )
                     Spacer(modifier = Modifier.height(12.dp))
                     Text(
-                        text = "No saved drafts!",
+                        text = if (drafts.isEmpty()) "No saved drafts!" else "No drafts match your search",
                         style = MaterialTheme.typography.titleLarge,
                         fontWeight = FontWeight.Bold,
-                        color = Color.Gray
+                        color = MaterialTheme.colorScheme.onBackground.copy(alpha = 0.7f)
                     )
+                    Spacer(modifier = Modifier.height(4.dp))
                     Text(
-                        text = "When you save an unfinished survey, it will appear here safely.",
+                        text = "Unfinished surveys are auto-saved locally and appear here.",
                         style = MaterialTheme.typography.bodyMedium,
-                        color = Color.Gray
+                        color = MaterialTheme.colorScheme.onBackground.copy(alpha = 0.6f)
                     )
                 }
             }
         } else {
             LazyColumn(modifier = Modifier.fillMaxSize()) {
-                items(drafts) { draft ->
+                items(filteredDrafts, key = { it.recordId }) { draft ->
                     Card(
                         shape = RoundedCornerShape(20.dp),
-                        colors = CardDefaults.cardColors(containerColor = Color(0xFFFFF3E0)),
+                        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.secondaryContainer),
                         modifier = Modifier
                             .fillMaxWidth()
                             .padding(vertical = 8.dp)
@@ -118,18 +146,21 @@ fun DraftsScreen(
                                 verticalAlignment = Alignment.CenterVertically,
                                 horizontalArrangement = Arrangement.SpaceBetween
                             ) {
-                                Row(verticalAlignment = Alignment.CenterVertically) {
+                                Row(
+                                    verticalAlignment = Alignment.CenterVertically,
+                                    modifier = Modifier.weight(1f)
+                                ) {
                                     Box(
                                         modifier = Modifier
                                             .size(40.dp)
                                             .clip(CircleShape)
-                                            .background(Color(0xFFFFB74D)),
+                                            .background(MaterialTheme.colorScheme.secondary.copy(alpha = 0.22f)),
                                         contentAlignment = Alignment.Center
                                     ) {
                                         Icon(
                                             imageVector = Icons.Default.EditNote,
                                             contentDescription = null,
-                                            tint = Color(0xFFE65100),
+                                            tint = MaterialTheme.colorScheme.onSecondaryContainer,
                                             modifier = Modifier.size(24.dp)
                                         )
                                     }
@@ -139,21 +170,21 @@ fun DraftsScreen(
                                             text = draft.formTitle,
                                             style = MaterialTheme.typography.titleMedium,
                                             fontWeight = FontWeight.Bold,
-                                            color = Color(0xFFE65100)
+                                            color = MaterialTheme.colorScheme.onSecondaryContainer
                                         )
                                         Text(
-                                            text = "Last edited: ${dateFormat.format(Date(draft.updatedAt))}",
+                                            text = "Edited: ${dateFormat.format(Date(draft.updatedAt))} • ${draft.answers.size} answered",
                                             style = MaterialTheme.typography.labelMedium,
-                                            color = Color(0xFF5D4037)
+                                            color = MaterialTheme.colorScheme.onSecondaryContainer.copy(alpha = 0.8f)
                                         )
                                     }
                                 }
 
-                                IconButton(onClick = { onDeleteDraft(draft.recordId) }) {
+                                IconButton(onClick = { pendingDeleteId = draft.recordId }) {
                                     Icon(
                                         imageVector = Icons.Default.Delete,
                                         contentDescription = "Discard Draft",
-                                        tint = Color(0xFFC62828)
+                                        tint = MaterialTheme.colorScheme.error
                                     )
                                 }
                             }
@@ -161,9 +192,11 @@ fun DraftsScreen(
                             Spacer(modifier = Modifier.height(14.dp))
 
                             AccessibleBigButton(
-                                text = "▶ Resume Draft",
+                                text = "Resume Draft",
+                                icon = Icons.Default.PlayArrow,
                                 onClick = { onResumeDraft(draft) },
-                                containerColor = Color(0xFFE65100),
+                                containerColor = MaterialTheme.colorScheme.secondary,
+                                contentColor = MaterialTheme.colorScheme.onSecondary,
                                 isLargeText = isLargeText
                             )
                         }
@@ -171,5 +204,26 @@ fun DraftsScreen(
                 }
             }
         }
+    }
+
+    pendingDeleteId?.let { recordId ->
+        AlertDialog(
+            onDismissRequest = { pendingDeleteId = null },
+            title = { Text("Discard Draft?", fontWeight = FontWeight.Bold) },
+            text = { Text("This draft and its local attachments will be permanently deleted.") },
+            confirmButton = {
+                TextButton(onClick = {
+                    onDeleteDraft(recordId)
+                    pendingDeleteId = null
+                }) {
+                    Text("Discard", color = MaterialTheme.colorScheme.error, fontWeight = FontWeight.Bold)
+                }
+            },
+            dismissButton = {
+                TextButton(onClick = { pendingDeleteId = null }) {
+                    Text("Cancel")
+                }
+            }
+        )
     }
 }

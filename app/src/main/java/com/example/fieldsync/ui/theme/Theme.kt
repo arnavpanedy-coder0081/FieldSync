@@ -6,6 +6,7 @@ import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
+import com.example.fieldsync.data.models.ThemeMode
 
 private val LightColorScheme = lightColorScheme(
     primary = FieldPrimaryBlue,
@@ -21,9 +22,15 @@ private val LightColorScheme = lightColorScheme(
     tertiaryContainer = FieldTertiaryContainer,
     onTertiaryContainer = Color(0xFF002204),
     background = FieldBackgroundLight,
+    onBackground = Color(0xFF0F172A),
     surface = Color.White,
+    onSurface = Color(0xFF0F172A),
     surfaceVariant = FieldSurfaceVariantLight,
-    onSurfaceVariant = Color(0xFF1E293B)
+    onSurfaceVariant = Color(0xFF1E293B),
+    error = Color(0xFFB71C1C),
+    onError = Color.White,
+    errorContainer = Color(0xFFFFEBEE),
+    onErrorContainer = Color(0xFF7F0000)
 )
 
 private val DarkColorScheme = darkColorScheme(
@@ -33,21 +40,34 @@ private val DarkColorScheme = darkColorScheme(
     onPrimaryContainer = Color(0xFFD0E4FF),
     secondary = Color(0xFFFFB74D),
     onSecondary = Color(0xFF4A1A00),
-    secondaryContainer = Color(0xFF6D2800),
+    secondaryContainer = Color(0xFF5D2700),
     onSecondaryContainer = Color(0xFFFFDCC8),
     tertiary = Color(0xFF81C784),
     onTertiary = Color(0xFF00390A),
-    background = Color(0xFF121212),
-    surface = Color(0xFF1E1E1E),
-    surfaceVariant = Color(0xFF2C2C2C),
-    onSurfaceVariant = Color(0xFFE0E0E0)
+    tertiaryContainer = Color(0xFF1B431E),
+    onTertiaryContainer = Color(0xFFC8E6C9),
+    background = Color(0xFF101418),
+    onBackground = Color(0xFFE6EBF0),
+    surface = Color(0xFF181D23),
+    onSurface = Color(0xFFE6EBF0),
+    surfaceVariant = Color(0xFF232A32),
+    onSurfaceVariant = Color(0xFFD5DCE4),
+    error = Color(0xFFEF9A9A),
+    onError = Color(0xFF690005),
+    errorContainer = Color(0xFF5A1515),
+    onErrorContainer = Color(0xFFFFDAD6)
 )
 
 @Composable
 fun FieldSyncTheme(
-    darkTheme: Boolean = isSystemInDarkTheme(),
+    themeMode: ThemeMode = ThemeMode.SYSTEM,
     content: @Composable () -> Unit
 ) {
+    val darkTheme = when (themeMode) {
+        ThemeMode.SYSTEM -> isSystemInDarkTheme()
+        ThemeMode.LIGHT -> false
+        ThemeMode.DARK -> true
+    }
     val colorScheme = if (darkTheme) DarkColorScheme else LightColorScheme
 
     MaterialTheme(

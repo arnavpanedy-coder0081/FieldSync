@@ -1,9 +1,6 @@
 package com.example.fieldsync.ui.navigation
 
-import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.Assignment
 import androidx.compose.material.icons.filled.CheckCircle
@@ -24,6 +21,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
@@ -35,14 +33,14 @@ enum class NavScreen(
     HOME("home", "Home", Icons.Default.Home),
     SURVEYS("surveys", "Surveys", Icons.AutoMirrored.Filled.Assignment),
     DRAFTS("drafts", "Drafts", Icons.Default.EditNote),
-    SUBMITTED("submitted", "Submitted", Icons.Default.CheckCircle),
+    SUBMITTED("submitted", "Records", Icons.Default.CheckCircle),
     SYNC("sync", "Sync", Icons.Default.Sync),
     SETTINGS("settings", "Settings", Icons.Default.Settings)
 }
 
 @Composable
 fun BottomNavBar(
-    currentRoute: String,
+    currentRoute: String?,
     draftCount: Int,
     pendingSyncCount: Int,
     isLargeText: Boolean,
@@ -61,12 +59,20 @@ fun BottomNavBar(
                     BadgedBox(
                         badge = {
                             if (screen == NavScreen.DRAFTS && draftCount > 0) {
-                                Badge(containerColor = Color(0xFFE65100)) {
-                                    Text("$draftCount", color = Color.White, fontWeight = FontWeight.Bold)
+                                Badge(containerColor = MaterialTheme.colorScheme.secondary) {
+                                    Text(
+                                        "$draftCount",
+                                        color = MaterialTheme.colorScheme.onSecondary,
+                                        fontWeight = FontWeight.Bold
+                                    )
                                 }
                             } else if (screen == NavScreen.SYNC && pendingSyncCount > 0) {
                                 Badge(containerColor = Color(0xFF0288D1)) {
-                                    Text("$pendingSyncCount", color = Color.White, fontWeight = FontWeight.Bold)
+                                    Text(
+                                        "$pendingSyncCount",
+                                        color = Color.White,
+                                        fontWeight = FontWeight.Bold
+                                    )
                                 }
                             }
                         }
@@ -74,15 +80,17 @@ fun BottomNavBar(
                         Icon(
                             imageVector = screen.icon,
                             contentDescription = screen.title,
-                            modifier = Modifier.size(24.dp)
+                            modifier = Modifier.size(22.dp)
                         )
                     }
                 },
                 label = {
                     Text(
                         text = screen.title,
-                        fontSize = if (isLargeText) 13.sp else 11.sp,
-                        fontWeight = if (isSelected) FontWeight.ExtraBold else FontWeight.Normal
+                        fontSize = if (isLargeText) 12.sp else 11.sp,
+                        fontWeight = if (isSelected) FontWeight.ExtraBold else FontWeight.Normal,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
                     )
                 },
                 colors = NavigationBarItemDefaults.colors(
